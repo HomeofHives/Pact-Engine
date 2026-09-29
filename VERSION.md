@@ -1,0 +1,23 @@
+# AI Engineering Kit Version
+
+Current Version:
+
+1.0.0
+
+
+## Status
+
+Initial foundation.
+
+
+## Release Date
+
+2026-09-28
+
+
+## Contract Versions Included in 1.0.0
+
+- Project Context: v2
+- Agent Execution Contract: v1
+- Agent Registry: v2
+- Project Memory Contract: v1
