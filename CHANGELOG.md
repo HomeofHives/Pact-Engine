@@ -1,6 +1,16 @@
 # Changelog
 
 
+## [1.2.0] - 2026-10-01
+
+Added Capabilities Layer.
+
+Added:
+
+- File System Capability Contract v1 (`capabilities/filesystem.md`)
+- Git Capability Contract v1 (`capabilities/git.md`)
+- Terminal Capability Contract v1 (`capabilities/terminal.md`)
+
 ## [1.1.0] - 2026-10-01
 
 Added Context Intelligence layer.
