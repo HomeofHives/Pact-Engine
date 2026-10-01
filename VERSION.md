@@ -21,3 +21,5 @@ Initial foundation.
 - Agent Execution Contract: v1
 - Agent Registry: v2
 - Project Memory Contract: v1
+- Harness Adapter Contract: v1
+- Capability Discovery Contract: v1
