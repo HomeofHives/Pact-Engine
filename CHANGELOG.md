@@ -1,6 +1,14 @@
 # Changelog
 
 
+## [1.3.0] - 2026-10-01
+
+Added MCP Tooling Layer.
+
+Added:
+
+- MCP Contract v1 (`policies/mcp.md`) to govern external tooling, context injection, and secure authentication handshakes.
+
 ## [1.2.0] - 2026-10-01
 
 Added Capabilities Layer.

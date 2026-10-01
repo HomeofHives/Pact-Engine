@@ -2,7 +2,7 @@
 
 Current Version:
 
-1.2.0
+1.3.0
 
 
 ## Status
@@ -15,7 +15,7 @@ Initial foundation.
 2026-09-28
 
 
-## Contract Versions Included in 1.2.0
+## Contract Versions Included in 1.3.0
 
 - Project Context: v2
 - Agent Execution Contract: v1
@@ -26,3 +26,4 @@ Initial foundation.
 - Context Intelligence Contract: v1
 - Context Manifest: v1
 - Capability Contracts: v1 (Filesystem, Git, Terminal)
+- MCP Contract: v1
