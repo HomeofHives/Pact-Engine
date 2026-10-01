@@ -27,6 +27,18 @@ function handleLine(line) {
     }
     return;
   }
+  if (req.method === 'write_file') {
+    const toolPath = path.join(__dirname, 'tools', 'safe-writer.js');
+    const res = spawnSync(process.execPath, [toolPath, line], { encoding: 'utf8' });
+    if (res.stdout && res.stdout.trim()) {
+      console.log(res.stdout.trim());
+    } else if (res.error) {
+      console.log(JSON.stringify({ jsonrpc: '2.0', error: { code: -32000, message: 'Tool execution failed: ' + res.error.message }, id }));
+    } else {
+      console.log(JSON.stringify({ jsonrpc: '2.0', error: { code: -32000, message: 'Tool produced no output' }, id }));
+    }
+    return;
+  }
   console.log(JSON.stringify({ jsonrpc: '2.0', error: { code: -32601, message: 'Method not found: ' + req.method }, id }));
 }
 
