@@ -1,6 +1,19 @@
 # Changelog
 
 
+## [1.1.0] - 2026-10-01
+
+Added Context Intelligence layer.
+
+Added:
+
+- Context Intelligence Contract v1 (`docs/context-intelligence.md`)
+- Context Manifest v1 template (`templates/context-manifest.yml`)
+
+Updated:
+
+- `docs/context-loading.md` to enforce manifest-driven loading
+
 ## [1.0.0] - 2026-09-28
 
 Initial AI Engineering Kit foundation.

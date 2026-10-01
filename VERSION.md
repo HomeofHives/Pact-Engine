@@ -2,7 +2,7 @@
 
 Current Version:
 
-1.0.0
+1.1.0
 
 
 ## Status
@@ -15,7 +15,7 @@ Initial foundation.
 2026-09-28
 
 
-## Contract Versions Included in 1.0.0
+## Contract Versions Included in 1.1.0
 
 - Project Context: v2
 - Agent Execution Contract: v1
@@ -23,3 +23,5 @@ Initial foundation.
 - Project Memory Contract: v1
 - Harness Adapter Contract: v1
 - Capability Discovery Contract: v1
+- Context Intelligence Contract: v1
+- Context Manifest: v1

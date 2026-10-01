@@ -1,0 +1,60 @@
+# Context Manifest Template
+# Conforms to docs/context-intelligence.md Section 4 (Context Intelligence Contract v1).
+# The resolver selects WHAT to load; the harness handles HOW it is loaded.
+# Field semantics define conformance; serialization may be YAML or JSON.
+
+# Matched project identifier, or "unidentified" with reason.
+# Example: "example-project" or "unidentified (no match in memories/projects/)".
+project_id: <project-id>
+
+# Exactly one primary type.
+# Allowed: Architecture | Feature | Bug | Review | Security | Bootstrap
+# Append provisional flag only when no type fits cleanly.
+task_type: <task-type>
+# task_type_provisional: false  # Set true when using closest-type fallback; explain in notes.
+
+# Smallest sufficient set from the role registry.
+roles:
+  primary: <role-id>  # e.g. developer, debugger, architect, reviewer, security
+  supporting: []  # e.g. [security]; keep empty when no supporting role is needed.
+
+# Applicable workflow file, or stated gap when none fits.
+# Example: workflows/feature-development.md | workflows/bug-fixing.md | none (gap: <reason>)
+workflow: <workflows/workflow-file.md>
+
+# Contracts the task operates under. Always includes AGENTS.md.
+required_contracts:
+  - AGENTS.md
+  - docs/context-loading.md
+  - docs/capability-discovery.md
+  - docs/agent-execution.md
+  # - <project-specific-contract>  # Add only when the task requires it.
+
+# Path to the authoritative project-context record for project_id.
+project_context_path: memories/projects/<project-id>/context.md
+
+# Bounded list of selected durable memories (gotchas, ADRs).
+# Include only entries overlapping the task type and mapped files.
+relevant_memories:
+  - id: <memory-id>  # e.g. adr-003-error-handling
+    relevance: <one-line reason this memory governs the mapped area>
+
+# Bounded list of mapped file or symbol paths in scope for loading.
+# Must not expand to the whole repository for non-bootstrap tasks.
+relevant_source_files:
+  - <path/to/file-or-symbol>  # e.g. src/orders/validate.ts
+
+# Task-relevant capabilities with states from Capability Discovery Contract v1.
+# State is exactly one of: AVAILABLE | UNAVAILABLE | UNKNOWN | RESTRICTED
+required_capabilities:
+  - capability: file read
+    state: <AVAILABLE | UNAVAILABLE | UNKNOWN | RESTRICTED>
+  - capability: repository search
+    state: <AVAILABLE | UNAVAILABLE | UNKNOWN | RESTRICTED>
+  # - capability: <tests | build | git status | git diff | ...>
+  #   state: <AVAILABLE | UNAVAILABLE | UNKNOWN | RESTRICTED>
+
+# Directories, subsystems, or categories explicitly out of scope, with reason.
+excluded_areas:
+  - path: <path-or-area>  # e.g. src/billing/
+    reason: <why out of scope>
