@@ -74,6 +74,18 @@ function main() {
   }
 
   try {
+    if (fs.existsSync(resolved)) {
+      try {
+        const backupDir = path.join(root, '.ai', 'backups');
+        fs.mkdirSync(backupDir, { recursive: true });
+        // Flat-map relative path to prevent collisions (e.g., sub_dir_file.js_<ts>.bak).
+        const flat = path.relative(root, resolved).replace(/[\\/]/g, '_');
+        fs.copyFileSync(resolved, path.join(backupDir, flat + '_' + Date.now() + '.bak'));
+      } catch (e) {
+        console.log(JSON.stringify(errorResponse(id, -32001, 'Backup failed, write aborted: ' + e.message)));
+        return;
+      }
+    }
     fs.mkdirSync(path.dirname(resolved), { recursive: true });
     fs.writeFileSync(resolved, content, 'utf8');
     console.log(JSON.stringify({ jsonrpc: '2.0', result: 'File written successfully: ' + filepath, id }));
