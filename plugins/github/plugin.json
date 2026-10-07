@@ -1,0 +1,7 @@
+{
+  "id": "github-mcp",
+  "version": "1.0.0",
+  "type": "external-npx",
+  "description": "Exposes GitHub repository, issue, and code search capabilities.",
+  "enforcement": "Must be run as a separate process via harnesses/mcp_servers.json. Do not merge its tools into the local mcp/server.js."
+}
