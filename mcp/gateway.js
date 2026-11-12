@@ -62,6 +62,10 @@ class ChildMcpClient {
       }
     });
 
+    if (this.child.stderr) {
+      this.child.stderr.resume();
+    }
+
     if (this.child.stdin) {
       this.child.stdin.on('error', () => {});
     }

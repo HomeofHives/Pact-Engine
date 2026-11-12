@@ -17,7 +17,7 @@ protocol is. Core kit contracts in `AGENTS.md` remain authoritative.
 | Repo Search | MUST | AVAILABLE | Native search tool for pattern matching across the repository. |
 | Git Inspection | MUST | AVAILABLE via shell | `git status`, `git diff`, `git log` via the CLI's shell tool; shell output is authoritative. |
 | Command Execution | MUST | AVAILABLE | Shell tool runs project commands, type checks, tests, lint/build per `AGENTS.md` §14. |
-| MCP Integration | MAY | AVAILABLE WITH CONFIG | Reads `~/.gemini/antigravity/config/mcp_config.json` (shared) or project-local `.agents/mcp_config.json` (synced from `harnesses/mcp_servers.json` via `npm run sync`); if a required server is absent or fails `/mcp` verification, treat as `UNAVAILABLE` and degrade per §4 below. |
+| MCP Integration | MAY | AVAILABLE WITH CONFIG | Reads `~/.gemini/config/mcp_config.json` (shared) or project-local `.agents/mcp_config.json` (synced from `harnesses/mcp_servers.json` via `npm run sync`); if a required server is absent or fails `/mcp` verification, treat as `UNAVAILABLE` and degrade per §4 below. |
 | Skills | MAY | AVAILABLE WITH CONFIG | Reads `SKILL.md` packages under project-local `.agents/skills/` (synced from `skills/` via `npm run sync`), `~/.gemini/skills/` (shared), or `~/.gemini/antigravity-cli/skills/` (CLI-only). Confirm placement with `/skills`; a skill placed at `~/.gemini/antigravity/skills/` is not picked up by current builds. |
 | Plugins | MAY | AVAILABLE WITH CONFIG | Global/shared plugins resolve from `~/.gemini/antigravity/config/plugins/`, symlinked into `antigravity-ide/plugins/`. |
 | Browser Access | MAY | AVAILABLE WITH CONFIG | Via an MCP browser-automation server (e.g. Playwright); no capability without one configured. |

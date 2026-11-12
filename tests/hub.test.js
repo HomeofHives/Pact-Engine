@@ -119,6 +119,32 @@ test('serializeCodexMcpToml preserves user config, formats args/env, and updates
   const outRemote = serializeCodexMcpToml({ vercel: { type: 'http', url: 'https://mcp.vercel.com' } }, '');
   assert.match(outRemote, /\[mcp_servers\.vercel\]/);
   assert.match(outRemote, /url = "https:\/\/mcp\.vercel\.com"/);
+
+  const dupToml = [
+    '[mcp_servers.codegraph]',
+    'command = "tokless"',
+    'args = ["run-mcp"]',
+    '[mcp_servers.codegraph.env]',
+    'FOO = "1"',
+    '[mcp_servers.kit-governance]',
+    'command = "node"',
+    'args = ["old/mcp/server.js"]',
+    '[mcp_servers.keep_me]',
+    'command = "echo"',
+    'args = ["ok"]'
+  ].join('\n');
+  const outDedup = serializeCodexMcpToml(
+    {
+      codegraph: { command: 'npx', args: ['-y', '@colbymchenry/codegraph@1.6.2', 'serve', '--mcp'] },
+      'pact-governance': { command: 'node', args: ['/abs/mcp/server.js'] }
+    },
+    dupToml
+  );
+  assert.equal((outDedup.match(/\[mcp_servers\.codegraph\]/g) || []).length, 1);
+  assert.ok(!outDedup.includes('[mcp_servers.codegraph.env]'));
+  assert.ok(!outDedup.includes('[mcp_servers.kit-governance]'));
+  assert.ok(outDedup.includes('[mcp_servers.keep_me]'));
+  assert.ok(outDedup.includes('[mcp_servers.pact-governance]'));
 });
 
 test('plugin resolution handles compiled vs gateway mode, profile filters, and provenance checks', (t) => {
@@ -222,7 +248,7 @@ test('syncHarness compiles all 4 harnesses in compiled & gateway modes with lock
   assert.match(fs.readFileSync(globalCodex, 'utf8'), /\[mcp_servers\.pact\]/);
   const backupFiles = fs.readdirSync(path.join(fakeHome, '.pact', 'backups'));
   assert.ok(backupFiles.length >= 1);
-  assert.ok(fs.existsSync(path.join(fakeHome, '.gemini', 'antigravity', 'config', 'mcp_config.json')));
+  assert.ok(fs.existsSync(path.join(fakeHome, '.gemini', 'config', 'mcp_config.json')));
   assert.ok(fs.existsSync(path.join(fakeHome, '.claude.json')));
   assert.ok(fs.existsSync(path.join(fakeHome, '.config', 'opencode', 'opencode.json')));
 
