@@ -1,0 +1,17 @@
+{
+  "id": "context7-mcp",
+  "version": "1.0.0",
+  "type": "external-npx",
+  "description": "Fetches current, version-accurate library and framework documentation at request time, reducing reliance on potentially stale training knowledge for API shapes.",
+  "source": "github.com/upstash/context7",
+  "license": "MIT",
+  "profiles": ["core", "web", "frontend", "backend", "db", "security", "github", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "@upstash/context7-mcp@1"]
+  },
+  "skills": ["fastify-backend"],
+  "transport": "npx @upstash/context7-mcp (stdio)",
+  "auth": "None required for public documentation lookups; an optional API key raises rate limits.",
+  "enforcement": "Use before implementing against an unfamiliar or fast-moving dependency's API. Treat its output as reference, not as authorization to skip reading the project's own usage of that dependency (AGENTS.md §6)."
+}

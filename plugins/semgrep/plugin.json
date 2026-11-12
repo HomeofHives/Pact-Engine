@@ -1,0 +1,17 @@
+{
+  "id": "semgrep-mcp",
+  "version": "1.0.1",
+  "type": "external-uvx",
+  "description": "Static analysis for security vulnerabilities and code-quality patterns across the changed files, using Semgrep's open rule registry.",
+  "source": "github.com/semgrep/mcp",
+  "license": "LGPL-2.1",
+  "profiles": ["security", "full"],
+  "mcp": {
+    "command": "uvx",
+    "args": ["semgrep-mcp"]
+  },
+  "skills": ["repo-audit", "security-review"],
+  "transport": "uvx semgrep-mcp (stdio; Python package, requires uv on PATH), or docker run ghcr.io/semgrep/mcp -t stdio with no local Python dependency",
+  "auth": "None for the public ruleset; an optional Semgrep AppSec Platform token enables private rules and supply-chain scanning.",
+  "enforcement": "Run against the diff, not the full tree, for scope control (AGENTS.md §7). Findings feed the Security role (agents/registry.md); do not silently auto-fix a finding — report it per workflows/code-review.md."
+}

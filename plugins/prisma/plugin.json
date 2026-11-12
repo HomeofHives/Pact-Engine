@@ -1,0 +1,17 @@
+{
+  "id": "prisma-mcp",
+  "version": "1.0.0",
+  "type": "external-npx",
+  "description": "Official Prisma CLI stdio MCP server for inspecting schema, migration status, local Prisma Postgres, and database modeling.",
+  "source": "github.com/prisma/prisma",
+  "license": "Apache-2.0",
+  "profiles": ["backend", "db", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "prisma@7.10.1", "mcp"]
+  },
+  "skills": ["prisma-orm"],
+  "transport": "npx prisma mcp (stdio)",
+  "auth": "None for local schema/migrations; database operations use project DATABASE_URL from shell env.",
+  "enforcement": "Never run destructive or production schema pushes/resets without explicit human approval per AGENTS.md §22."
+}

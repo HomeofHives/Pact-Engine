@@ -1,0 +1,17 @@
+{
+  "id": "filesystem-mcp",
+  "version": "1.0.0",
+  "type": "external-npx",
+  "description": "Scoped filesystem access for harnesses whose native file tools are weaker or sandboxed differently than the kit expects; also useful for cross-checking native tool output.",
+  "source": "github.com/modelcontextprotocol/servers (src/filesystem)",
+  "license": "MIT",
+  "profiles": ["full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-filesystem@2.3.0", "."]
+  },
+  "skills": [],
+  "transport": "npx @modelcontextprotocol/server-filesystem <allowed-path> (stdio)",
+  "auth": "None",
+  "enforcement": "The allowed-path argument MUST be scoped to this project's working directory, never a home directory or filesystem root. Redundant with native file tools on most harnesses — only enable where capability discovery (docs/capability-discovery.md) shows native read/write as UNAVAILABLE or RESTRICTED."
+}

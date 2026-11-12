@@ -1,0 +1,17 @@
+{
+  "id": "context-mode-mcp",
+  "version": "1.0.169",
+  "type": "external-npx",
+  "description": "Free local sandbox execution and SQLite FTS5 indexing MCP server that keeps raw logs, large files, and scraped pages out of the LLM context window (saving up to 90%+ input tokens).",
+  "source": "github.com/mksglu/context-mode",
+  "license": "Elastic-2.0",
+  "profiles": ["core", "backend", "frontend", "db", "security", "web", "github", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "context-mode@1.0.169"]
+  },
+  "skills": ["token-efficiency"],
+  "transport": "npx context-mode (stdio)",
+  "auth": "None (100% local sandbox + SQLite FTS5)",
+  "enforcement": "Route large command outputs, log scans, and >200-line file parsing through ctx_execute / ctx_execute_file / ctx_batch_execute. Never use ctx subprocesses to bypass AGENTS.md §22 destructive checks."
+}

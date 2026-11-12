@@ -1,0 +1,17 @@
+{
+  "id": "vercel-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official hosted Vercel MCP server for inspecting deployments, build logs, projects, and Vercel platform documentation over OAuth Streamable HTTP.",
+  "source": "vercel.com/docs/mcp/vercel-mcp",
+  "license": "Proprietary-Service",
+  "profiles": ["frontend", "web", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.vercel.com"
+  },
+  "skills": ["vercel-frontend"],
+  "transport": "https://mcp.vercel.com (Streamable HTTP)",
+  "auth": "OAuth via compatible MCP harness (Claude Code, Antigravity, Codex, OpenCode); never store tokens in repository files.",
+  "enforcement": "Read-only inspection by default; production deployments, env var writes, and rollbacks require explicit user authorization per AGENTS.md §21-22."
+}

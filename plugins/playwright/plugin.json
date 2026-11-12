@@ -1,0 +1,17 @@
+{
+  "id": "playwright-mcp",
+  "version": "1.0.0",
+  "type": "external-npx",
+  "description": "Drives a real browser via the accessibility tree for E2E testing, UI verification, and interactive web automation.",
+  "source": "github.com/microsoft/playwright-mcp",
+  "license": "Apache-2.0",
+  "profiles": ["web", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["@playwright/mcp@0.0.85"]
+  },
+  "skills": [],
+  "transport": "npx @playwright/mcp (stdio)",
+  "auth": "None",
+  "enforcement": "Browser session is local and ephemeral by default. Do not navigate to or submit credentials into third-party login forms without explicit user authorization (AGENTS.md §21). Satisfies the Browser Access optional capability in docs/harness-adapter.md §4 for harnesses that lack one natively."
+}

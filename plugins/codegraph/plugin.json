@@ -1,0 +1,17 @@
+{
+  "id": "codegraph-mcp",
+  "version": "1.6.2",
+  "type": "external-npx",
+  "description": "Free local tree-sitter AST & call-graph MCP server returning exact symbol source, callers, and blast radius in a single call instead of multi-turn grep/read loops.",
+  "source": "github.com/colbymchenry/codegraph",
+  "license": "MIT",
+  "profiles": ["core", "backend", "frontend", "db", "security", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "@colbymchenry/codegraph@1.6.2", "serve", "--mcp"]
+  },
+  "skills": ["token-efficiency"],
+  "transport": "npx @colbymchenry/codegraph serve --mcp (stdio)",
+  "auth": "None (100% local SQLite codegraph index under .codegraph/)",
+  "enforcement": "Call codegraph_explore before raw file greps when .codegraph/ exists. Exclude .codegraph/ from git commits and ignore giant monorepo caches/worktrees when indexing."
+}
