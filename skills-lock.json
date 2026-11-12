@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "importedFrom": "FlowPilot (.claude/skills)",
+  "excludedProjectSpecific": [
+    "flowpilot-architecture",
+    "fullstack-feature",
+    "implementation-audit",
+    "prisma-safety-audit",
+    "tenant-security",
+    "verification"
+  ],
+  "skills": {
+    "agent-browser": { "source": "vercel-labs/agent-browser", "sourceType": "github" },
+    "banner-design": { "source": "flowpilot-import/banner-design", "sourceType": "local" },
+    "brand": { "source": "flowpilot-import/brand", "sourceType": "local" },
+    "design": { "source": "flowpilot-import/design", "sourceType": "local" },
+    "design-system": { "source": "flowpilot-import/design-system", "sourceType": "local" },
+    "fastify-best-practices": { "source": "mcollina/skills", "sourceType": "github" },
+    "frontend-design": { "source": "anthropics/skills", "sourceType": "github" },
+    "prisma-cli": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-client-api": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-compute": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-database-setup": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-driver-adapter-implementation": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-mongodb-upgrade": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-postgres": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-postgres-setup": { "source": "prisma/skills", "sourceType": "github" },
+    "prisma-upgrade-v7": { "source": "prisma/skills", "sourceType": "github" },
+    "redesign-existing-projects": { "source": "leonxlnx/taste-skill", "sourceType": "github" },
+    "shadcn": { "source": "shadcn-ui/ui", "sourceType": "github" },
+    "slides": { "source": "flowpilot-import/slides", "sourceType": "local" },
+    "ui-styling": { "source": "flowpilot-import/ui-styling", "sourceType": "local" },
+    "ui-ux-pro-max": { "source": "flowpilot-import/ui-ux-pro-max", "sourceType": "local" },
+    "vercel-react-best-practices": { "source": "vercel-labs/agent-skills", "sourceType": "github" }
+  }
+}
