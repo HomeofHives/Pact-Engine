@@ -1,0 +1,26 @@
+{
+  "name": "pact-cli",
+  "version": "2.0.0-alpha.0",
+  "private": false,
+  "license": "MIT",
+  "description": "Pact — Contract-driven context scoping, runtime guardrails, and multi-harness governance for AI coding agents.",
+  "bin": {
+    "pact": "./bin/pact.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node bin/pact.js check",
+    "sync": "node bin/pact.js sync"
+  },
+  "keywords": [
+    "ai-agents",
+    "mcp",
+    "context-management",
+    "claude-code",
+    "codex",
+    "antigravity"
+  ]
+}

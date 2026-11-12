@@ -1,0 +1,48 @@
+name: Pact CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [20, 24]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Run unit and integration tests
+        run: npm test
+
+      - name: Run Pact integrity check
+        run: npm run check
+
+      - name: Verify plugins and skills
+        run: |
+          node bin/pact.js plugin verify
+          node bin/pact.js skill validate
+
+      - name: Run Pact doctor
+        run: node bin/pact.js doctor
+
+      - name: Smoke-test CLI on fresh repository
+        shell: bash
+        run: |
+          TMP_DIR=$(mktemp -d)
+          node bin/pact.js init "$TMP_DIR" --id ci-smoke --harness antigravity,claude-code,codex,opencode
+          node bin/pact.js resolve "fix auth bug" --json
+          (cd "$TMP_DIR" && node "$GITHUB_WORKSPACE/bin/pact.js" sync --targets all --mode gateway)
+          (cd "$TMP_DIR" && node "$GITHUB_WORKSPACE/bin/pact.js" resolve "add endpoint" --write)
+          (cd "$TMP_DIR" && node "$GITHUB_WORKSPACE/bin/pact.js" doctor --json)
+          rm -rf "$TMP_DIR"

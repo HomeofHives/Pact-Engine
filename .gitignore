@@ -1,2 +1,5 @@
-
-.ai/backups/
+.ai/
+mcp/*.log
+.codegraph/
+node_modules/
+.pact-lock.json

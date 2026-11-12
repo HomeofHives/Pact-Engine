@@ -1,21 +1,21 @@
-# AI Engineering Kit Version
+# Pact Version
 
 Current Version:
 
-1.3.0
+2.0.0-alpha.0
 
 
 ## Status
 
-Initial foundation.
+Rebranded from AI Engineering Kit to Pact; Phase 1 `pact` CLI, deterministic resolver, doctor, multi-harness compiler, and CI pipeline.
 
 
 ## Release Date
 
-2026-09-28
+2026-11-11
 
 
-## Contract Versions Included in 1.3.0
+## Contract Versions Included in 2.0.0-alpha.0
 
 - Project Context: v2
 - Agent Execution Contract: v1
@@ -27,3 +27,4 @@ Initial foundation.
 - Context Manifest: v1
 - Capability Contracts: v1 (Filesystem, Git, Terminal)
 - MCP Contract: v1
+- Skills Contract: v1
