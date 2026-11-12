@@ -1,6 +1,6 @@
 # Harness Adapter Contract v1
 
-Define the provider-independent interface between AI-Engineering-Kit
+Define the provider-independent interface between Pact (formerly AI-Engineering-Kit)
 and external AI coding harnesses such as Claude Code, Codex CLI,
 OpenCode, Aider, and future compatible tools.
 
@@ -66,7 +66,7 @@ A compatible harness MAY provide:
 Absence of an optional capability does not affect compatibility.
 See §8 for graceful degradation.
 
-## 5. What the AI-Engineering-Kit owns
+## 5. What Pact owns
 
 The kit owns:
 

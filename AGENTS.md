@@ -1,8 +1,8 @@
-# AI Engineering Kit — Agent Contract
+# Pact — Agent Contract
 
-Version: 1.0.0
+Version: 2.0.0-alpha.0
 
-This file defines the universal operating contract for AI agents working on projects using AI-Engineering-Kit.
+This file defines the universal operating contract for AI agents working on projects using Pact (formerly AI Engineering Kit).
 
 It is intentionally provider-neutral. Claude, Codex, OpenCode, Aider, or any future agent must treat this contract as the project's agent operating protocol.
 
