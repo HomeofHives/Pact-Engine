@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-Establish a standardized, safe protocol for how the AI-Engineering-Kit interfaces with external data pipelines, runtime environments, and tools without hardcoding custom execution blocks.
+Establish a standardized, safe protocol for how Pact interfaces with external data pipelines, runtime environments, and tools without hardcoding custom execution blocks.
 
 ## 2. Tool Exposure Boundaries
 

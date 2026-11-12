@@ -1,8 +1,74 @@
-const fs = require('fs');
-const path = require('path');
+const crypto = require('node:crypto');
+const fs = require('node:fs');
+const path = require('node:path');
+const {
+  resolveContainedPath,
+  loadProtectedAreas,
+  findMatchingArea,
+  isProtectedSecretPath
+} = require('../lib/containment');
 
 function errorResponse(id, code, message) {
   return { jsonrpc: '2.0', error: { code, message }, id: id !== undefined ? id : null };
+}
+
+function writeFileTool(params = {}, ctx = {}) {
+  const filepath = params && params.filepath;
+  const content = params && params.content;
+  const excludedAreas = params && params.excluded_areas;
+
+  if (typeof filepath !== 'string' || filepath.length === 0 || filepath.includes('\0')) {
+    return { ok: false, code: -32602, message: 'Invalid params: filepath must be a non-empty string' };
+  }
+  if (typeof content !== 'string') {
+    return { ok: false, code: -32602, message: 'Invalid params: content must be a string' };
+  }
+
+  const rootDir = ctx.rootDir ? path.resolve(ctx.rootDir) : process.cwd();
+  const protectedRes = loadProtectedAreas(rootDir, excludedAreas);
+  if (!protectedRes.ok) {
+    return { ok: false, code: -32602, message: protectedRes.error };
+  }
+
+  const contained = resolveContainedPath(rootDir, filepath, { allowMissing: true, rejectRoot: true });
+  if (!contained.ok) {
+    return { ok: false, code: contained.code || -32602, message: contained.error };
+  }
+
+  if (isProtectedSecretPath(contained.resolved)) {
+    return { ok: false, code: -32602, message: 'Access denied: protected secret file (.env)' };
+  }
+
+  const blockedBy = findMatchingArea(contained.realRoot, contained.resolved, protectedRes.areas);
+  if (blockedBy) {
+    return { ok: false, code: -32602, message: 'Invalid params: filepath blocked by excluded area: ' + blockedBy };
+  }
+
+  let backupPath;
+  try {
+    if (fs.existsSync(contained.resolved)) {
+      if (fs.lstatSync(contained.resolved).isDirectory()) {
+        return { ok: false, code: -32602, message: 'Invalid params: filepath is a directory' };
+      }
+      try {
+        const backupDir = path.join(contained.realRoot, '.ai', 'backups');
+        fs.mkdirSync(backupDir, { recursive: true });
+        // Flat-map relative path and add random suffix to avoid 1ms overwrite collisions.
+        const flat = path.relative(contained.realRoot, contained.resolved).replace(/[\\/]/g, '_');
+        const suffix = `${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
+        backupPath = path.join(backupDir, `${flat}_${suffix}.bak`);
+        fs.copyFileSync(contained.resolved, backupPath);
+      } catch (e) {
+        return { ok: false, code: -32001, message: 'Backup failed, write aborted: ' + e.message };
+      }
+    }
+
+    fs.mkdirSync(path.dirname(contained.resolved), { recursive: true });
+    fs.writeFileSync(contained.resolved, content, 'utf8');
+    return { ok: true, text: 'File written successfully: ' + filepath, backupPath };
+  } catch (e) {
+    return { ok: false, code: -32000, message: 'File write failed: ' + e.message };
+  }
 }
 
 function main() {
@@ -15,13 +81,12 @@ function main() {
   let req;
   try {
     req = JSON.parse(input);
-  } catch (e) {
+  } catch (_e) {
     console.log(JSON.stringify(errorResponse(null, -32700, 'Parse error: invalid JSON')));
     return;
   }
 
   const id = req.id !== undefined ? req.id : null;
-
   if (req.jsonrpc !== '2.0' || typeof req.method !== 'string') {
     console.log(JSON.stringify(errorResponse(id, -32600, 'Invalid Request: expected JSON-RPC 2.0 with method')));
     return;
@@ -32,66 +97,18 @@ function main() {
     return;
   }
 
-  const params = req.params || {};
-  const filepath = params.filepath;
-  const content = params.content;
-  const excludedAreas = params.excluded_areas;
-  if (typeof filepath !== 'string' || filepath.length === 0) {
-    console.log(JSON.stringify(errorResponse(id, -32602, 'Invalid params: filepath must be a non-empty string')));
+  const res = writeFileTool(req.params || {});
+  if (!res.ok) {
+    console.log(JSON.stringify(errorResponse(id, res.code, res.message)));
     return;
   }
-  if (typeof content !== 'string') {
-    console.log(JSON.stringify(errorResponse(id, -32602, 'Invalid params: content must be a string')));
-    return;
-  }
-  if (excludedAreas !== undefined && !Array.isArray(excludedAreas)) {
-    console.log(JSON.stringify(errorResponse(id, -32602, 'Invalid params: excluded_areas must be an array of strings')));
-    return;
-  }
-
-  // Contain all writes to the invoking working directory (repository root).
-  const root = path.resolve(process.cwd());
-  const resolved = path.resolve(root, filepath);
-  const contained = resolved === root || resolved.startsWith(root + path.sep);
-  if (!contained) {
-    console.log(JSON.stringify(errorResponse(id, -32602, 'Invalid params: filepath escapes repository root')));
-    return;
-  }
-  if (resolved === root) {
-    console.log(JSON.stringify(errorResponse(id, -32602, 'Invalid params: filepath must target a file, not the repository root')));
-    return;
-  }
-
-  if (Array.isArray(excludedAreas)) {
-    for (const area of excludedAreas) {
-      if (typeof area !== 'string' || area.length === 0) continue;
-      const excludedResolved = path.resolve(root, area);
-      if (resolved === excludedResolved || resolved.startsWith(excludedResolved + path.sep)) {
-        console.log(JSON.stringify(errorResponse(id, -32602, 'Invalid params: filepath blocked by excluded area: ' + area)));
-        return;
-      }
-    }
-  }
-
-  try {
-    if (fs.existsSync(resolved)) {
-      try {
-        const backupDir = path.join(root, '.ai', 'backups');
-        fs.mkdirSync(backupDir, { recursive: true });
-        // Flat-map relative path to prevent collisions (e.g., sub_dir_file.js_<ts>.bak).
-        const flat = path.relative(root, resolved).replace(/[\\/]/g, '_');
-        fs.copyFileSync(resolved, path.join(backupDir, flat + '_' + Date.now() + '.bak'));
-      } catch (e) {
-        console.log(JSON.stringify(errorResponse(id, -32001, 'Backup failed, write aborted: ' + e.message)));
-        return;
-      }
-    }
-    fs.mkdirSync(path.dirname(resolved), { recursive: true });
-    fs.writeFileSync(resolved, content, 'utf8');
-    console.log(JSON.stringify({ jsonrpc: '2.0', result: 'File written successfully: ' + filepath, id }));
-  } catch (e) {
-    console.log(JSON.stringify(errorResponse(id, -32000, 'File write failed: ' + e.message)));
-  }
+  console.log(JSON.stringify({ jsonrpc: '2.0', result: { content: [{ type: 'text', text: res.text }] }, id }));
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = {
+  writeFileTool
+};
