@@ -1,0 +1,17 @@
+{
+  "id": "cloudflare-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official hosted Cloudflare MCP server for inspecting and managing Workers, Pages, DNS records, WAF rules, KV/D1/R2 storage, and edge analytics over Streamable HTTP.",
+  "source": "github.com/cloudflare/mcp",
+  "license": "Apache-2.0",
+  "profiles": ["cloud", "edge", "production", "cybersecurity", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.cloudflare.com/mcp"
+  },
+  "skills": ["cloudflare"],
+  "transport": "https://mcp.cloudflare.com/mcp (Streamable HTTP)",
+  "auth": "OAuth or CLOUDFLARE_API_TOKEN via compatible MCP harness (Claude Code, Antigravity, Codex, OpenCode); never store tokens in repository files.",
+  "enforcement": "Read-only inspection by default; DNS mutations, Worker deployments, WAF rule modifications, and cache purging require explicit user authorization per AGENTS.md §21-22."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sentry-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official hosted Sentry MCP server for inspecting production crash reports, resolving issues, tracing error breadcrumbs, and monitoring release health over Streamable HTTP.",
+  "source": "github.com/getsentry/sentry-mcp",
+  "license": "MIT",
+  "profiles": ["observability", "production", "security", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.sentry.dev/sse"
+  },
+  "skills": ["production-readiness"],
+  "transport": "https://mcp.sentry.dev/sse (Streamable HTTP)",
+  "auth": "OAuth or Sentry User Auth Token via compatible MCP harness; never store tokens in repository files.",
+  "enforcement": "Read-only issue inspection, crash triage, and performance telemetry analysis by default. Issue resolution or alert rule modification requires explicit user authorization per AGENTS.md §21-22."
+}
