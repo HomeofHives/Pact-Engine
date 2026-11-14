@@ -16,7 +16,9 @@
     "prisma",
     "vercel",
     "context-mode",
-    "codegraph"
+    "codegraph",
+    "cloudflare",
+    "sentry"
   ],
   "enabledSkills": [
     "repo-audit",
@@ -26,6 +28,9 @@
     "fastify-backend",
     "prisma-orm",
     "token-efficiency",
+    "cloudflare",
+    "production-readiness",
+    "web-animation",
     "agent-browser",
     "banner-design",
     "brand",
@@ -48,5 +53,32 @@
     "ui-styling",
     "ui-ux-pro-max",
     "vercel-react-best-practices"
-  ]
+  ],
+  "profiles": {
+    "development": {
+      "description": "API backend, Prisma ORM, Fastify, Next.js/Vite frontend",
+      "plugins": ["prisma", "context7", "vercel", "pact-governance"],
+      "skills": ["fastify-backend", "fastify-best-practices", "prisma-orm", "prisma-cli", "prisma-client-api", "prisma-database-setup", "prisma-driver-adapter-implementation", "prisma-postgres", "prisma-postgres-setup", "prisma-upgrade-v7", "prisma-mongodb-upgrade", "prisma-compute", "vercel-frontend", "vercel-react-best-practices"]
+    },
+    "cybersecurity": {
+      "description": "Static vulnerability analysis, security review, edge WAF, containment",
+      "plugins": ["semgrep", "pact-governance", "cloudflare"],
+      "skills": ["security-review", "repo-audit"]
+    },
+    "ai-ml": {
+      "description": "AST indexing, in-sandbox derivation, browser automation, token efficiency",
+      "plugins": ["codegraph", "context-mode", "playwright", "firecrawl", "pact-governance"],
+      "skills": ["token-efficiency", "agent-browser"]
+    },
+    "production": {
+      "description": "Operational readiness, Cloudflare Workers/DNS/WAF, Sentry telemetry, Vercel deployments",
+      "plugins": ["cloudflare", "sentry", "vercel", "github", "pact-governance"],
+      "skills": ["production-readiness", "cloudflare", "pr-description"]
+    },
+    "design": {
+      "description": "UI styling, web animations, micro-interactions, design tokens, presentations",
+      "plugins": ["chrome-devtools", "context7", "pact-governance"],
+      "skills": ["web-animation", "frontend-design", "redesign-existing-projects", "shadcn", "ui-styling", "ui-ux-pro-max", "design-system", "brand", "design", "banner-design", "slides"]
+    }
+  }
 }

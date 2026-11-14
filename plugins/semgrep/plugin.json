@@ -5,7 +5,7 @@
   "description": "Static analysis for security vulnerabilities and code-quality patterns across the changed files, using Semgrep's open rule registry.",
   "source": "github.com/semgrep/mcp",
   "license": "LGPL-2.1",
-  "profiles": ["security", "full"],
+  "profiles": ["security", "cybersecurity", "full"],
   "mcp": {
     "command": "uvx",
     "args": ["semgrep-mcp"]

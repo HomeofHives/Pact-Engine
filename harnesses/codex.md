@@ -105,3 +105,20 @@ missing optional capabilities are not errors by default. State what is
 missing, what cannot be verified, and what follow-up is needed. Never
 invent a missing capability or silently substitute an unverified
 alternative.
+
+## 5. Context Compaction & Recovery
+
+- **Proactive compaction:** Run `/compact` inside interactive Codex CLI
+  sessions to summarize older turns before approaching the model
+  context threshold.
+- **Threshold configuration:** In `~/.codex/config.toml` (or
+  `.codex/config.toml` outside Pact's managed `# BEGIN PACT MANAGED MCP`
+  block), set `model_auto_compact_token_limit` (or
+  `model_post_turn_compact_threshold_percent`) to trigger compaction
+  earlier when working under stricter model or proxy context budgets.
+- **Overflow recovery & continuity:** Keep non-interactive `codex exec`
+  runs bounded via `pact resolve` and `skills/token-efficiency/SKILL.md`.
+  If context saturates or degrades, start a new session reloading
+  `AGENTS.md`, `memories/`, and `git status`, and never treat a
+  compacted summary as more authoritative than source files
+  (`docs/context-loading.md`).

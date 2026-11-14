@@ -5,7 +5,7 @@
   "description": "Live debugging surface: network request inspection, performance traces, console output, and DOM state from a running Chrome instance — for diagnosing frontend defects the static source cannot explain.",
   "source": "github.com/ChromeDevTools/chrome-devtools-mcp",
   "license": "Apache-2.0",
-  "profiles": ["web", "full"],
+  "profiles": ["web", "frontend", "design", "development", "full"],
   "mcp": {
     "command": "npx",
     "args": ["-y", "chrome-devtools-mcp@1.13.0"]

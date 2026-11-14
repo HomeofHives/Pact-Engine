@@ -7,6 +7,10 @@
         "chrome-devtools-mcp@1.13.0"
       ]
     },
+    "cloudflare": {
+      "type": "http",
+      "url": "https://mcp.cloudflare.com/mcp"
+    },
     "codegraph": {
       "command": "npx",
       "args": [
@@ -84,6 +88,10 @@
       "args": [
         "semgrep-mcp"
       ]
+    },
+    "sentry": {
+      "type": "http",
+      "url": "https://mcp.sentry.dev/sse"
     },
     "vercel": {
       "type": "http",

@@ -5,7 +5,7 @@
   "description": "Official hosted Vercel MCP server for inspecting deployments, build logs, projects, and Vercel platform documentation over OAuth Streamable HTTP.",
   "source": "vercel.com/docs/mcp/vercel-mcp",
   "license": "Proprietary-Service",
-  "profiles": ["frontend", "web", "full"],
+  "profiles": ["frontend", "web", "development", "production", "full"],
   "mcp": {
     "type": "http",
     "url": "https://mcp.vercel.com"

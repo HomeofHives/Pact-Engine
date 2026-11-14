@@ -106,3 +106,19 @@ missing optional capabilities are not errors by default. State what is
 missing, what cannot be verified, and what follow-up is needed. Never
 invent a missing capability or silently substitute an unverified
 alternative.
+
+## 5. Context Compaction & Recovery
+
+- **Proactive compaction:** Run `/compact` in Antigravity IDE or CLI
+  when sessions grow long to summarize prior turns before context
+  saturation.
+- **Token-budget prevention:** Pair sessions with
+  `skills/token-efficiency/SKILL.md` (`pact resolve`, `codegraph_explore`,
+  `context-mode` sandbox derivation, and `pact sync --profile`) so raw
+  files, logs, and oversized MCP schemas stay out of the context
+  window.
+- **Overflow recovery & continuity:** Because compacted summaries are
+  lossy (`docs/context-loading.md` §1 rule 8), re-verify critical file
+  state directly before editing; if context degrades or saturates,
+  start a fresh session anchored on `AGENTS.md`, `memories/`, and
+  `git status`.

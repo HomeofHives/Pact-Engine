@@ -15,6 +15,9 @@ scripts it needs.
 | `fastify-backend/` | Fastify routes, JSON Schema validation, plugin encapsulation | `context7` |
 | `prisma-orm/` | Prisma schema modeling, migration safety, query optimization | `prisma`, `context7` |
 | `token-efficiency/` | Input/output token reduction via `pact resolve`, `codegraph`, `context-mode`, profile pruning, and terse outputs | `codegraph`, `context-mode` |
+| `cloudflare/` | Cloudflare edge deployment, Workers/Pages, DNS, WAF security, CDN caching, rate limiting | `cloudflare` |
+| `production-readiness/` | Comprehensive operational audit: health checks, graceful shutdown, timeouts, pooling, logging, error boundaries, rollback | `sentry`, optional `cloudflare` |
+| `web-animation/` | Living UI motion, micro-interactions, magnetic buttons, spring transitions, exit animations | `chrome-devtools`, optional `context7` |
 
 ## Imported Generalized Skills (`skills-lock.json`)
 

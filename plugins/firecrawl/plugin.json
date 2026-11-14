@@ -5,7 +5,7 @@
   "description": "Scrapes, crawls, and extracts structured, LLM-ready content (markdown, schema-based JSON) from JavaScript-rendered websites — covers sites the filesystem/fetch tools cannot render.",
   "source": "github.com/firecrawl/firecrawl-mcp-server",
   "license": "MIT",
-  "profiles": ["web", "full"],
+  "profiles": ["web", "ai-ml", "full"],
   "mcp": {
     "command": "npx",
     "args": ["-y", "firecrawl-mcp@3"],

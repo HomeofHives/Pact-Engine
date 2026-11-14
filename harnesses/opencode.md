@@ -58,3 +58,9 @@ Optional capabilities from `docs/harness-adapter.md` §4 that are limited or con
 - GitHub integration / Parallel agents: config-dependent. Degrade by performing sequential scoped work and requesting manual `gh` execution by the user when unavailable.
 
 Per `docs/harness-adapter.md` §8 and `docs/capability-discovery.md` §7: missing optional capabilities are not errors by default. State what is missing, what cannot be verified, and what follow-up is needed. Never invent a missing capability or silently substitute an unverified alternative.
+
+## 5. Context Compaction & Recovery
+
+- **Proactive compaction:** Run `/compact` in the OpenCode TUI/CLI before hitting the model's context ceiling.
+- **Threshold configuration:** In `opencode.json` (project or `~/.config/opencode/opencode.json`, preserved outside Pact's managed `mcp` block), configure `compaction` (`auto: true`, `prune: true` to trim older tool outputs, `reserved` buffer tokens so compaction calls do not themselves overflow, and `keep.tokens` for verbatim recent turns).
+- **Overflow recovery & continuity:** If compaction fails or recall degrades, start a clean session anchored on `AGENTS.md`, `memories/`, and `git status`, and pair with `skills/token-efficiency/SKILL.md` so large reads and tool outputs stay bounded (`docs/context-loading.md`).

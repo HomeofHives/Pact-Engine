@@ -1,0 +1,126 @@
+{
+  "mcp": {
+    "chrome-devtools": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "chrome-devtools-mcp@1.13.0"
+      ],
+      "enabled": true
+    },
+    "cloudflare": {
+      "type": "remote",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "enabled": true
+    },
+    "codegraph": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@colbymchenry/codegraph@1.6.2",
+        "serve",
+        "--mcp"
+      ],
+      "enabled": true
+    },
+    "context-mode": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "context-mode@1.0.169"
+      ],
+      "enabled": true
+    },
+    "context7": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@upstash/context7-mcp@1"
+      ],
+      "enabled": true
+    },
+    "filesystem": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.3.0",
+        "."
+      ],
+      "enabled": true
+    },
+    "firecrawl": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "firecrawl-mcp@3"
+      ],
+      "enabled": true,
+      "environment": {
+        "FIRECRAWL_API_KEY": "${FIRECRAWL_API_KEY}"
+      }
+    },
+    "github": {
+      "type": "local",
+      "command": [
+        "docker",
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "enabled": true
+    },
+    "pact-governance": {
+      "type": "local",
+      "command": [
+        "node",
+        "mcp/server.js"
+      ],
+      "enabled": true
+    },
+    "playwright": {
+      "type": "local",
+      "command": [
+        "npx",
+        "@playwright/mcp@0.0.85"
+      ],
+      "enabled": true
+    },
+    "prisma": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "prisma@7.10.1",
+        "mcp"
+      ],
+      "enabled": true
+    },
+    "semgrep": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "semgrep-mcp"
+      ],
+      "enabled": true
+    },
+    "sentry": {
+      "type": "remote",
+      "url": "https://mcp.sentry.dev/sse",
+      "enabled": true
+    },
+    "vercel": {
+      "type": "remote",
+      "url": "https://mcp.vercel.com",
+      "enabled": true
+    }
+  }
+}

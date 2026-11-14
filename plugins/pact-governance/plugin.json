@@ -5,7 +5,7 @@
   "description": "Local stdio governance MCP server enforcing repository containment, .env secret protection, read sizing, backups, and Pact skill/plugin discovery.",
   "source": "local (mcp/server.js)",
   "license": "MIT",
-  "profiles": ["core", "security", "web", "github", "full"],
+  "profiles": ["core", "security", "cybersecurity", "development", "ai-ml", "production", "design", "web", "github", "full"],
   "mcp": {
     "command": "node",
     "args": ["mcp/server.js"]

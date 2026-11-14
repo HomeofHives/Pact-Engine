@@ -103,3 +103,26 @@ missing optional capabilities are not errors by default. State what is
 missing, what cannot be verified, and what follow-up is needed. Never
 invent a missing capability or silently substitute an unverified
 alternative.
+
+## 5. Context Compaction & Recovery
+
+- **Proactive compaction:** Run `/compact` before context saturation.
+  When routing through third-party proxies or routers (such as
+  `claude-code-router` / OpenAI-compatible endpoints), set
+  `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=70` (and keep any router
+  `longContextThreshold` well below the upstream model's hard limit,
+  e.g. `650000` for a 1M limit) because Claude Code's token counter can
+  undercount upstream tokenizers and overshoot hard limits before
+  auto-compaction fires.
+- **Overflow recovery (`/compact` HTTP 400):** If a session exceeds the
+  upstream context limit so `/compact` itself fails, run `/rewind` (or
+  press `Esc` twice), select an earlier turn, and choose
+  **Conversation only** — never restore code when uncommitted workspace
+  changes exist — then run `/compact`. If rewind cannot bring history
+  under the limit, run `/clear` and resume from `AGENTS.md`,
+  `memories/`, and `git status`.
+- **Post-compaction continuity:** Summaries are lossy; after
+  compaction or `/clear`, re-anchor on `AGENTS.md`, `docs/context-loading.md`,
+  and `skills/token-efficiency/SKILL.md` (`pact resolve`, `codegraph`,
+  `context-mode`) rather than trusting recalled details over source
+  files.

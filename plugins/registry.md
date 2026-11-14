@@ -40,6 +40,12 @@ no-secrets-in-repo rule.
 - **codegraph**: `colbymchenry/codegraph` (`1.6.2`, MIT, npx, free local).
   Tree-sitter AST & call-graph indexing (`codegraph_explore`) for single-call
   structural retrieval.
+- **cloudflare**: Official hosted Cloudflare MCP server (`https://mcp.cloudflare.com/mcp`,
+  Apache-2.0, Streamable HTTP). Cloudflare Workers, Pages, DNS records, WAF rules,
+  KV/D1/R2 storage, and edge analytics inspection.
+- **sentry**: Official hosted Sentry MCP server (`https://mcp.sentry.dev/sse`,
+  MIT, Streamable HTTP). Production crash reports, error breadcrumb tracing,
+  issue triage, and release health monitoring.
 
 ## Provenance Policy
 

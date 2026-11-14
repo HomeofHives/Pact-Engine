@@ -5,7 +5,7 @@
   "description": "Free local sandbox execution and SQLite FTS5 indexing MCP server that keeps raw logs, large files, and scraped pages out of the LLM context window (saving up to 90%+ input tokens).",
   "source": "github.com/mksglu/context-mode",
   "license": "Elastic-2.0",
-  "profiles": ["core", "backend", "frontend", "db", "security", "web", "github", "full"],
+  "profiles": ["core", "backend", "frontend", "db", "security", "web", "github", "ai-ml", "full"],
   "mcp": {
     "command": "npx",
     "args": ["-y", "context-mode@1.0.169"]

@@ -5,7 +5,7 @@
   "description": "Official Prisma CLI stdio MCP server for inspecting schema, migration status, local Prisma Postgres, and database modeling.",
   "source": "github.com/prisma/prisma",
   "license": "Apache-2.0",
-  "profiles": ["backend", "db", "full"],
+  "profiles": ["backend", "db", "development", "full"],
   "mcp": {
     "command": "npx",
     "args": ["-y", "prisma@7.10.1", "mcp"]

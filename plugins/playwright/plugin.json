@@ -5,7 +5,7 @@
   "description": "Drives a real browser via the accessibility tree for E2E testing, UI verification, and interactive web automation.",
   "source": "github.com/microsoft/playwright-mcp",
   "license": "Apache-2.0",
-  "profiles": ["web", "full"],
+  "profiles": ["web", "ai-ml", "full"],
   "mcp": {
     "command": "npx",
     "args": ["@playwright/mcp@0.0.85"]

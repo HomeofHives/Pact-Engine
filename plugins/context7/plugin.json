@@ -5,7 +5,7 @@
   "description": "Fetches current, version-accurate library and framework documentation at request time, reducing reliance on potentially stale training knowledge for API shapes.",
   "source": "github.com/upstash/context7",
   "license": "MIT",
-  "profiles": ["core", "web", "frontend", "backend", "db", "security", "github", "full"],
+  "profiles": ["core", "web", "frontend", "backend", "db", "security", "development", "design", "github", "full"],
   "mcp": {
     "command": "npx",
     "args": ["-y", "@upstash/context7-mcp@1"]

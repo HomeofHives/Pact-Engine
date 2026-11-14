@@ -21,6 +21,12 @@ function helpText() {
     'Commands:',
     '  init [dir]          Bootstrap Pact into a repository (--id, --harness, --force)',
     '  sync                Compile skills & plugins into harnesses (--targets all|..., --scope project|global, --mode compiled|gateway, --profile, --exclusive)',
+    '  dev                 Shortcut: sync development profile across all harnesses',
+    '  sec | cyber         Shortcut: sync cybersecurity profile across all harnesses',
+    '  ai                  Shortcut: sync ai-ml profile across all harnesses',
+    '  prod                Shortcut: sync production profile across all harnesses',
+    '  design              Shortcut: sync design profile across all harnesses',
+    '  full                Shortcut: sync full suite across all harnesses',
     '  plugin <action>     Manage plugins: list | enable <name> | disable <name> | verify',
     '  skill <action>      Manage skills: list | enable <name> | disable <name> | validate',
     '  resolve "<task>"    Generate a bounded Context Manifest (--json, --write, --max-files)',
@@ -83,6 +89,34 @@ function runCli(argv = process.argv.slice(2), io = { stdout: process.stdout, std
     } else {
       io.stdout.write(`Initialized Pact (${res.stack}) for '${res.projectId}'.\n`);
       io.stdout.write(`Created: ${res.created.length}, Overwritten: ${res.overwritten.length}, Skipped: ${res.skipped.length}\n`);
+    }
+    return 0;
+  }
+
+  const SHORTCUT_PROFILES = {
+    dev: 'development',
+    sec: 'cybersecurity',
+    cyber: 'cybersecurity',
+    ai: 'ai-ml',
+    prod: 'production',
+    design: 'design',
+    full: 'full'
+  };
+
+  if (SHORTCUT_PROFILES[cmd]) {
+    const profile = SHORTCUT_PROFILES[cmd];
+    const targets = values.targets || 'all';
+    const res = syncHarness(cwd, {
+      targets,
+      scope: values.scope,
+      mode: values.mode,
+      profile,
+      exclusive: values.exclusive
+    });
+    if (values.json) {
+      io.stdout.write(JSON.stringify(res, null, 2) + '\n');
+    } else {
+      io.stdout.write(`Synced Pact domain profile '${profile}' targets (${res.targets.join(', ')}): ${res.written.join(', ')}\n`);
     }
     return 0;
   }

@@ -1,0 +1,57 @@
+# BEGIN PACT MANAGED MCP
+[mcp_servers.chrome-devtools]
+command = "npx"
+args = ["-y", "chrome-devtools-mcp@1.13.0"]
+
+[mcp_servers.cloudflare]
+url = "https://mcp.cloudflare.com/mcp"
+
+[mcp_servers.codegraph]
+command = "npx"
+args = ["-y", "@colbymchenry/codegraph@1.6.2", "serve", "--mcp"]
+
+[mcp_servers.context-mode]
+command = "npx"
+args = ["-y", "context-mode@1.0.169"]
+
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp@1"]
+
+[mcp_servers.filesystem]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-filesystem@2.3.0", "."]
+
+[mcp_servers.firecrawl]
+command = "npx"
+args = ["-y", "firecrawl-mcp@3"]
+[mcp_servers.firecrawl.env]
+FIRECRAWL_API_KEY = "${FIRECRAWL_API_KEY}"
+
+[mcp_servers.github]
+command = "docker"
+args = ["run", "-i", "--rm", "-e", "GITHUB_PERSONAL_ACCESS_TOKEN", "ghcr.io/github/github-mcp-server"]
+
+[mcp_servers.pact-governance]
+command = "node"
+args = ["mcp/server.js"]
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["@playwright/mcp@0.0.85"]
+
+[mcp_servers.prisma]
+command = "npx"
+args = ["-y", "prisma@7.10.1", "mcp"]
+
+[mcp_servers.semgrep]
+command = "uvx"
+args = ["semgrep-mcp"]
+
+[mcp_servers.sentry]
+url = "https://mcp.sentry.dev/sse"
+
+[mcp_servers.vercel]
+url = "https://mcp.vercel.com"
+
+# END PACT MANAGED MCP

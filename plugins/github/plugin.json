@@ -5,7 +5,7 @@
   "description": "Exposes GitHub repository, issue, PR, code search, and Actions capabilities via the official GitHub-maintained MCP server.",
   "source": "github.com/github/github-mcp-server",
   "license": "MIT",
-  "profiles": ["github", "full"],
+  "profiles": ["github", "production", "development", "full"],
   "mcp": {
     "command": "docker",
     "args": [

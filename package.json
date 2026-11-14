@@ -13,7 +13,14 @@
   "scripts": {
     "test": "node --test tests/*.test.js",
     "check": "node bin/pact.js check",
-    "sync": "node bin/pact.js sync"
+    "sync": "node bin/pact.js sync",
+    "sync:all": "node bin/pact.js sync --targets all",
+    "dev": "node bin/pact.js dev",
+    "sec": "node bin/pact.js sec",
+    "ai": "node bin/pact.js ai",
+    "prod": "node bin/pact.js prod",
+    "design": "node bin/pact.js design",
+    "full": "node bin/pact.js full"
   },
   "keywords": [
     "ai-agents",
