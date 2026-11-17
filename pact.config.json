@@ -48,6 +48,7 @@
     "prisma-postgres-setup",
     "prisma-upgrade-v7",
     "redesign-existing-projects",
+    "rederive",
     "shadcn",
     "slides",
     "ui-styling",
@@ -66,9 +67,9 @@
       "skills": ["security-review", "repo-audit"]
     },
     "ai-ml": {
-      "description": "AST indexing, in-sandbox derivation, browser automation, token efficiency",
+      "description": "AST indexing, in-sandbox derivation, browser automation, token efficiency, Socratic learning",
       "plugins": ["codegraph", "context-mode", "playwright", "firecrawl", "pact-governance"],
-      "skills": ["token-efficiency", "agent-browser"]
+      "skills": ["token-efficiency", "agent-browser", "rederive"]
     },
     "production": {
       "description": "Operational readiness, Cloudflare Workers/DNS/WAF, Sentry telemetry, Vercel deployments",

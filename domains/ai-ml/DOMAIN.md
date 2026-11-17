@@ -2,7 +2,7 @@
 
 ## Purpose & Scope
 
-The AI-ML Domain delivers AST symbol indexers, call-graph retrieval, in-sandbox code derivation, token efficiency, programmatic browser interaction, and multi-agent workflow capabilities.
+The AI-ML Domain delivers AST symbol indexers, call-graph retrieval, in-sandbox code derivation, token efficiency, Socratic codebase learning, programmatic browser interaction, and multi-agent workflow capabilities.
 
 ## Assigned Roles (`agents/registry.md`)
 
@@ -15,6 +15,7 @@ The AI-ML Domain delivers AST symbol indexers, call-graph retrieval, in-sandbox 
 | :--- | :--- | :--- |
 | `token-efficiency` | Context token minimization, AST indexing, in-sandbox code execution | `skills/token-efficiency/SKILL.md` |
 | `agent-browser` | Programmatic browser automation, form submission, screenshots, QA | `skills/agent-browser/SKILL.md` |
+| `rederive` | Socratic tutor for learning AI-generated codebases and architecture | `skills/rederive/SKILL.md` |
 
 ## MCP Plugins & Servers
 
@@ -26,5 +27,5 @@ The AI-ML Domain delivers AST symbol indexers, call-graph retrieval, in-sandbox 
 ## Compilation Profile
 
 ```bash
-node bin/pact.js sync --profile ai-ml --targets all
+npm run ai           # or node bin/pact.js sync --profile ai-ml --targets all
 ```
