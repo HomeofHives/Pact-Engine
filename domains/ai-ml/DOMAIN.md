@@ -16,6 +16,7 @@ The AI-ML Domain delivers AST symbol indexers, call-graph retrieval, in-sandbox 
 | `token-efficiency` | Context token minimization, AST indexing, in-sandbox code execution | `skills/token-efficiency/SKILL.md` |
 | `agent-browser` | Programmatic browser automation, form submission, screenshots, QA | `skills/agent-browser/SKILL.md` |
 | `rederive` | Socratic tutor for learning AI-generated codebases and architecture | `skills/rederive/SKILL.md` |
+| `redrive` | Alias for `rederive`: Socratic tutor for AI-generated codebases | `skills/redrive/SKILL.md` |
 
 ## MCP Plugins & Servers
 

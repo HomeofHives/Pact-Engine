@@ -28,6 +28,7 @@
     "prisma-upgrade-v7": { "source": "prisma/skills", "sourceType": "github" },
     "redesign-existing-projects": { "source": "leonxlnx/taste-skill", "sourceType": "github" },
     "rederive": { "source": "EricJujianZou/rederive", "sourceType": "github" },
+    "redrive": { "source": "EricJujianZou/rederive", "sourceType": "github" },
     "shadcn": { "source": "shadcn-ui/ui", "sourceType": "github" },
     "slides": { "source": "flowpilot-import/slides", "sourceType": "local" },
     "ui-styling": { "source": "flowpilot-import/ui-styling", "sourceType": "local" },

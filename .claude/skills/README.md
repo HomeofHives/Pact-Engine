@@ -19,6 +19,7 @@ scripts it needs.
 | `production-readiness/` | Comprehensive operational audit: health checks, graceful shutdown, timeouts, pooling, logging, error boundaries, rollback | `sentry`, optional `cloudflare` |
 | `web-animation/` | Living UI motion, micro-interactions, magnetic buttons, spring transitions, exit animations | `chrome-devtools`, optional `context7` |
 | `rederive/` | Socratic learning & architecture derivation from first principles, `/rederive`, AI codebase comprehension | `codegraph`, `context-mode` |
+| `redrive/` | Alias for `rederive`: Socratic learning & architecture derivation from first principles, `/redrive` | `codegraph`, `context-mode` |
 
 ## Imported Generalized Skills (`skills-lock.json`)
 
@@ -42,6 +43,7 @@ scripts it needs.
 | `prisma-upgrade-v7/` | Prisma ORM v6 to v7 migration guide | `prisma/skills` |
 | `redesign-existing-projects/` | Auditing and upgrading existing UIs | `leonxlnx/taste-skill` |
 | `rederive/` | Socratic codebase learning & reverse engineering | `EricJujianZou/rederive` |
+| `redrive/` | Socratic codebase learning alias for rederive | `EricJujianZou/rederive` |
 | `shadcn/` | shadcn/ui component management | `shadcn-ui/ui` |
 | `slides/` | HTML presentation generation | `skills-lock.json` |
 | `ui-styling/` | Accessible shadcn/ui + Tailwind styling | `skills-lock.json` |

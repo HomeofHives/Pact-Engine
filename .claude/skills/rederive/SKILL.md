@@ -1,6 +1,8 @@
 ---
 name: rederive
-description: Socratic codebase tutor that teaches developers unfamiliar or AI-generated projects by guiding them to re-derive architectural decisions from first principles through interactive questioning, progressive problem maps, and dependency analysis.
+description: Socratic codebase tutor that teaches developers unfamiliar or AI-generated projects by guiding them to re-derive architectural decisions from first principles through interactive questioning, progressive problem maps, and dependency analysis. Use when user asks to learn, understand, explain, or re-derive an AI-generated codebase or uses /rederive or /redrive.
+argument-hint: "[path-or-repo]"
+disable-model-invocation: false
 ---
 
 # Skill: ReDerive Codebase Tutor & Architecture Derivation

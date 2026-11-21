@@ -49,6 +49,7 @@
     "prisma-upgrade-v7",
     "redesign-existing-projects",
     "rederive",
+    "redrive",
     "shadcn",
     "slides",
     "ui-styling",
@@ -69,7 +70,7 @@
     "ai-ml": {
       "description": "AST indexing, in-sandbox derivation, browser automation, token efficiency, Socratic learning",
       "plugins": ["codegraph", "context-mode", "playwright", "firecrawl", "pact-governance"],
-      "skills": ["token-efficiency", "agent-browser", "rederive"]
+      "skills": ["token-efficiency", "agent-browser", "rederive", "redrive"]
     },
     "production": {
       "description": "Operational readiness, Cloudflare Workers/DNS/WAF, Sentry telemetry, Vercel deployments",
