@@ -15,10 +15,10 @@ npx pact-cli init
 Or run locally from this checkout:
 
 ```bash
+npm run doctor             # or node bin/pact.js doctor
+npm run check              # or node bin/pact.js check
 node bin/pact.js init /path/to/repo
 node bin/pact.js resolve "fix auth middleware bug"
-node bin/pact.js doctor
-node bin/pact.js check
 ```
 
 ## Functional Domains
@@ -27,22 +27,22 @@ Pact organizes all installed skills, plugins, and MCP endpoints into purpose-dri
 
 | Domain | Focus | Key Roles | Primary Skills | MCP Plugins | Shortcut |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`development/`** | Fastify backend, Prisma ORM, Next.js/Vite frontend | `developer`, `architect` | `fastify-backend`, `prisma-orm`, `vercel-frontend` | `prisma`, `context7`, `vercel` | `pact dev` |
-| **`cybersecurity/`** | Static vulnerability analysis, OWASP audits, secret isolation | `security`, `reviewer` | `security-review`, `repo-audit` | `semgrep`, `cloudflare`, `pact-governance` | `pact sec` |
-| **`ai-ml/`** | AST symbol indexing, sandbox execution, token reduction | `architect`, `developer` | `token-efficiency`, `agent-browser` | `codegraph`, `context-mode`, `playwright`, `firecrawl` | `pact ai` |
-| **`production/`** | Health probes (`/healthz`, `/readyz`), graceful shutdown, cloud infra, crash triage | `architect`, `developer`, `security` | `production-readiness`, `cloudflare`, `pr-description` | `cloudflare`, `sentry`, `vercel`, `github` | `pact prod` |
-| **`design/`** | Living UI motion, micro-interactions, design systems, tokens | `designer`, `developer` | `web-animation`, `frontend-design`, `shadcn`, `ui-styling` | `chrome-devtools`, `context7` | `pact design` |
+| **`development/`** | Fastify backend, Prisma ORM, Next.js/Vite frontend | `developer`, `architect` | `fastify-backend`, `prisma-orm`, `vercel-frontend` | `prisma`, `context7`, `vercel` | `npm run dev` |
+| **`cybersecurity/`** | Static vulnerability analysis, OWASP audits, secret isolation | `security`, `reviewer` | `security-review`, `repo-audit` | `semgrep`, `cloudflare`, `pact-governance` | `npm run sec` |
+| **`ai-ml/`** | AST symbol indexing, sandbox execution, token reduction, Socratic derivation | `architect`, `developer` | `token-efficiency`, `agent-browser`, `rederive` (or `redrive`) | `codegraph`, `context-mode`, `playwright`, `firecrawl` | `npm run ai` |
+| **`production/`** | Health probes (`/healthz`, `/readyz`), graceful shutdown, cloud infra, crash triage | `architect`, `developer`, `security` | `production-readiness`, `cloudflare`, `pr-description` | `cloudflare`, `sentry`, `vercel`, `github` | `npm run prod` |
+| **`design/`** | Living UI motion, micro-interactions, design systems, tokens | `designer`, `developer` | `web-animation`, `frontend-design`, `shadcn`, `ui-styling` | `chrome-devtools`, `context7` | `npm run design` |
 
 Switch active profiles instantly across all harnesses:
 
 ```bash
 # Target-specific domain shortcuts
-node bin/pact.js dev       # or npm run dev
-node bin/pact.js sec       # or npm run sec
-node bin/pact.js ai        # or npm run ai
-node bin/pact.js prod      # or npm run prod
-node bin/pact.js design    # or npm run design
-node bin/pact.js full      # or npm run full (full suite)
+npm run dev        # or node bin/pact.js dev
+npm run sec        # or node bin/pact.js sec
+npm run ai         # or node bin/pact.js ai
+npm run prod       # or node bin/pact.js prod
+npm run design     # or node bin/pact.js design
+npm run full       # or node bin/pact.js full (full suite)
 ```
 
 ## Core Commands
@@ -61,6 +61,8 @@ node bin/pact.js full      # or npm run full (full suite)
 
 ## Recent Additions
 
+- **AI-ML & Codebase Comprehension:**
+  - `skills/rederive/SKILL.md`: Socratic learning tutor (`/rederive`, `EricJujianZou/rederive`) that teaches developers unfamiliar or AI-generated projects by guiding them to re-derive architectural decisions from first principles using progressive problem maps (`.rederive/map.md`) and learning journals (`.rederive/log.md`).
 - **Production Readiness & Cloud Infrastructure:**
   - `skills/production-readiness/SKILL.md`: 8-point operational audit (health checks, graceful shutdown, timeouts, pooling, logging, rollback).
   - `plugins/cloudflare/plugin.json`: Official Cloudflare Streamable HTTP MCP (`https://mcp.cloudflare.com/mcp`) for Workers, Pages, DNS, and WAF.
