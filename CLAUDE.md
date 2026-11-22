@@ -20,6 +20,16 @@ Pact is a contract-driven context scoping, runtime guardrails, and multi-harness
 - `/repo-audit`: Whole-repository architecture and code quality audit (`.claude/skills/repo-audit/SKILL.md`).
 - `/pr-description`: Scoped PR title and description drafting (`.claude/skills/pr-description/SKILL.md`).
 
+## Specialized Sub-Agents (`.claude/agents/`)
+- `planner`: Phased implementation planning, requirements analysis, dependency mapping.
+- `chief-of-staff`: High-level multi-agent orchestration and epic coordination.
+- `tdd-guide`: Test-first development coach (Red -> Green -> Refactor).
+- `build-error-resolver`: Surgical compiler, bundler, and TypeScript error resolution.
+- `code-reviewer`: Line-by-line quality review across P0/P1/P2 severity tiers.
+- `security-reviewer`: OWASP vulnerabilities, injection, secrets, and auth audits.
+- `e2e-runner`: End-to-end integration and automated workflow verification.
+- `doc-updater`: Synchronization of README, API, and architectural documentation.
+
 ## ReDerive / Redrive Execution Protocol
 When the user requests to "learn", "understand", or "explain" this codebase (or an AI-generated project), or invokes `/rederive` or `/redrive`:
 - Strictly follow `.claude/skills/rederive/SKILL.md`.

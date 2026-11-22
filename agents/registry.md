@@ -130,3 +130,18 @@ hands findings back; it does not take over the task.
   remediation; or reversed when remediation dominates — decide by rule 1).
 - Architecture change involving security -> Architect + Security
   (Architect primary for structure, Security supporting for the surface).
+
+## Specialized Sub-Agent Delegations (ECC Catalog)
+
+When complex tasks benefit from fine-grained delegation, the primary role may delegate bounded sub-tasks to specialized agent definitions (in `.claude/agents/` for Claude Code or native subagents):
+
+| Specialist | Parent Role | Domain | Responsibility |
+| :--- | :--- | :--- | :--- |
+| `planner` | Architect / Developer | `development`, `ai-ml` | Break down complex features into phased, verifiable execution plans |
+| `chief-of-staff` | Architect | `ai-ml`, `development` | High-level orchestrator for multi-agent workstreams and milestones |
+| `tdd-guide` | Developer | `development` | Enforces test-first development (Red -> Green -> Refactor) |
+| `build-error-resolver` | Debugger | `development`, `production` | Diagnoses and surgically fixes build, compilation, and TypeScript breaks |
+| `code-reviewer` | Reviewer | `development`, `cybersecurity` | Rigorous line-by-line review across severity tiers (P0/P1/P2) |
+| `security-reviewer` | Security | `cybersecurity` | Scans for OWASP vulnerabilities, injection, secrets, and auth flaws |
+| `e2e-runner` | Developer / Reviewer | `production`, `development` | Executes automated end-to-end integration and user-path tests |
+| `doc-updater` | Reviewer / Developer | `development` | Synchronizes architecture decisions, APIs, and README documentation |

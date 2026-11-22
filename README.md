@@ -59,6 +59,21 @@ npm run full       # or node bin/pact.js full (full suite)
 | `pact check` | CI integrity gate: zero-byte files, broken doc links, skill frontmatter, mirror parity, provenance, and `@latest` pin bans. |
 | `pact mcp` | Starts `pact-governance` stdio MCP server + skill bridge (`pact_list_skills`, `pact_load_skill`, `pact_list_plugins`); pass `--gateway` to broker all enabled plugin MCP servers through one endpoint. |
 
+## Specialized Sub-Agents
+
+Pact bundles specialized sub-agent definitions (under `.claude/agents/` and `.agents/agents/`) adapted from the ECC catalog for context-bounded execution:
+
+| Sub-Agent | Role & Capability | Domain |
+| :--- | :--- | :--- |
+| `planner` | Phased implementation plans, dependency graphs, risk analysis | `development`, `ai-ml` |
+| `chief-of-staff` | Multi-agent coordination, milestone tracking, epic breakdown | `ai-ml`, `development` |
+| `tdd-guide` | Test-driven development coach (Red -> Green -> Refactor) | `development` |
+| `build-error-resolver` | Surgical TypeScript, compiler, bundler, and syntax error triage | `development`, `production` |
+| `code-reviewer` | Line-by-line quality audits across severity tiers (P0/P1/P2) | `development`, `cybersecurity` |
+| `security-reviewer` | OWASP vulnerability scans, injection, secret exposure, auth checks | `cybersecurity` |
+| `e2e-runner` | End-to-end integration journeys and Playwright automation | `production`, `development` |
+| `doc-updater` | Codebase-to-documentation synchronization and link integrity | `development` |
+
 ## Recent Additions
 
 - **AI-ML & Codebase Comprehension:**

@@ -11,6 +11,7 @@
   ],
   "skills": {
     "agent-browser": { "source": "vercel-labs/agent-browser", "sourceType": "github" },
+    "ecc-agents": { "source": "affaan-m/everything-claude-code", "sourceType": "github", "license": "MIT" },
     "banner-design": { "source": "flowpilot-import/banner-design", "sourceType": "local" },
     "brand": { "source": "flowpilot-import/brand", "sourceType": "local" },
     "design": { "source": "flowpilot-import/design", "sourceType": "local" },
