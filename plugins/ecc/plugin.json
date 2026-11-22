@@ -1,0 +1,15 @@
+{
+  "id": "ecc",
+  "version": "2.2.3",
+  "type": "agent-catalog",
+  "description": "ECC Universal Agent OS bundling 72 specialized subagents and engineering workflows by Affaan Mustafa.",
+  "source": "github.com/affaan-m/everything-claude-code",
+  "license": "MIT",
+  "author": {
+    "name": "Affaan Mustafa",
+    "url": "https://github.com/affaan-m"
+  },
+  "homepage": "https://github.com/affaan-m/ECC",
+  "repository": "https://github.com/affaan-m/ECC",
+  "profiles": ["full", "development", "cybersecurity", "ai-ml", "production", "design"]
+}

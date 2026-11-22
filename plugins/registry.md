@@ -46,6 +46,7 @@ no-secrets-in-repo rule.
 - **sentry**: Official hosted Sentry MCP server (`https://mcp.sentry.dev/sse`,
   MIT, Streamable HTTP). Production crash reports, error breadcrumb tracing,
   issue triage, and release health monitoring.
+- **ecc**: `affaan-m/everything-claude-code` (MIT). Universal Agent OS bundling 72 specialized subagents across planning, development, debugging, security, and architecture.
 
 ## Provenance Policy
 
