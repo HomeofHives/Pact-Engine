@@ -20,15 +20,21 @@ Pact is a contract-driven context scoping, runtime guardrails, and multi-harness
 - `/repo-audit`: Whole-repository architecture and code quality audit (`.claude/skills/repo-audit/SKILL.md`).
 - `/pr-description`: Scoped PR title and description drafting (`.claude/skills/pr-description/SKILL.md`).
 
-## Specialized Sub-Agents (`.claude/agents/`)
-- `planner`: Phased implementation planning, requirements analysis, dependency mapping.
-- `chief-of-staff`: High-level multi-agent orchestration and epic coordination.
-- `tdd-guide`: Test-first development coach (Red -> Green -> Refactor).
-- `build-error-resolver`: Surgical compiler, bundler, and TypeScript error resolution.
-- `code-reviewer`: Line-by-line quality review across P0/P1/P2 severity tiers.
-- `security-reviewer`: OWASP vulnerabilities, injection, secrets, and auth audits.
-- `e2e-runner`: End-to-end integration and automated workflow verification.
-- `doc-updater`: Synchronization of README, API, and architectural documentation.
+## Specialized Sub-Agents (`.claude/agents/` and `~/.claude/agents/`)
+All 78 specialist personas are registered as custom subagents in `.claude/agents/` and `~/.claude/agents/`.
+- **Discovery Note**: `/list-agents` in Claude Code only displays active running teammate daemon sessions. To inspect configured subagent templates, use `/agents` or ask Claude in chat.
+- **Invocation**: Claude Code invokes these subagents dynamically via the built-in `Agent` tool (`subagent_type: "<name>"`) or upon user prompt (e.g. "Use planner to map out...", "Run security-reviewer on...").
+- **Key Sub-Agents**:
+  - `planner`: Phased implementation planning, requirements analysis, dependency mapping.
+  - `architect` / `code-architect`: System design, modular boundaries, cross-cutting patterns.
+  - `chief-of-staff`: High-level multi-agent orchestration and epic coordination.
+  - `tdd-guide`: Test-first development coach (Red -> Green -> Refactor).
+  - `build-error-resolver`: Surgical compiler, bundler, and TypeScript error resolution.
+  - `code-reviewer`: Line-by-line quality review across P0/P1/P2 severity tiers.
+  - `security-reviewer` / `security`: OWASP vulnerabilities, injection, secrets, and auth audits.
+  - `silent-failure-hunter`: Unhandled rejections, empty catches, and silent error detection.
+  - `e2e-runner`: End-to-end integration and automated workflow verification.
+  - `doc-updater`: Synchronization of README, API, and architectural documentation.
 
 ## ReDerive / Redrive Execution Protocol
 When the user requests to "learn", "understand", or "explain" this codebase (or an AI-generated project), or invokes `/rederive` or `/redrive`:
