@@ -1,5 +1,18 @@
 {
   "mcp": {
+    "21st": {
+      "type": "remote",
+      "url": "https://21st.dev/api/mcp",
+      "enabled": true,
+      "headers": {
+        "x-api-key": "${API_KEY_21ST}"
+      }
+    },
+    "betterstack": {
+      "type": "remote",
+      "url": "https://mcp.betterstack.com",
+      "enabled": true
+    },
     "chrome-devtools": {
       "type": "local",
       "command": [
@@ -7,6 +20,11 @@
         "-y",
         "chrome-devtools-mcp@1.13.0"
       ],
+      "enabled": true
+    },
+    "clerk": {
+      "type": "remote",
+      "url": "https://mcp.clerk.com/mcp",
       "enabled": true
     },
     "cloudflare": {
@@ -23,6 +41,11 @@
         "serve",
         "--mcp"
       ],
+      "enabled": true
+    },
+    "coderabbit": {
+      "type": "remote",
+      "url": "https://mcp.coderabbit.ai/",
       "enabled": true
     },
     "context-mode": {
@@ -43,6 +66,11 @@
       ],
       "enabled": true
     },
+    "docusign": {
+      "type": "remote",
+      "url": "https://mcp.docusign.com/mcp",
+      "enabled": true
+    },
     "filesystem": {
       "type": "local",
       "command": [
@@ -50,6 +78,16 @@
         "-y",
         "@modelcontextprotocol/server-filesystem@2.3.0",
         "."
+      ],
+      "enabled": true
+    },
+    "firebase": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "firebase-tools@15.38.1",
+        "mcp"
       ],
       "enabled": true
     },
@@ -78,12 +116,46 @@
       ],
       "enabled": true
     },
+    "knowns-ui": {
+      "type": "remote",
+      "url": "https://knowns-ui.com/mcp",
+      "enabled": true
+    },
+    "linear": {
+      "type": "remote",
+      "url": "https://mcp.linear.app/mcp",
+      "enabled": true
+    },
+    "mobbin": {
+      "type": "remote",
+      "url": "https://api.mobbin.com/mcp",
+      "enabled": true
+    },
+    "mongodb-atlas": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "mongodb-mcp-server@3.4.0"
+      ],
+      "enabled": true
+    },
+    "outclass": {
+      "type": "remote",
+      "url": "https://outclass.design/mcp",
+      "enabled": true
+    },
     "pact-governance": {
       "type": "local",
       "command": [
         "node",
         "mcp/server.js"
       ],
+      "enabled": true
+    },
+    "parallel": {
+      "type": "remote",
+      "url": "https://search.parallel.ai/mcp",
       "enabled": true
     },
     "playwright": {
@@ -104,6 +176,11 @@
       ],
       "enabled": true
     },
+    "qodo": {
+      "type": "remote",
+      "url": "https://open-aware.qodo.ai/mcp",
+      "enabled": true
+    },
     "semgrep": {
       "type": "local",
       "command": [
@@ -115,6 +192,44 @@
     "sentry": {
       "type": "remote",
       "url": "https://mcp.sentry.dev/sse",
+      "enabled": true
+    },
+    "sonarqube": {
+      "type": "local",
+      "command": [
+        "docker",
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "SONARQUBE_TOKEN",
+        "-e",
+        "SONARQUBE_URL",
+        "sonarsource/sonarqube-mcp:1.21.0.2975"
+      ],
+      "enabled": true
+    },
+    "supabase": {
+      "type": "remote",
+      "url": "https://mcp.supabase.com/mcp",
+      "enabled": true
+    },
+    "tavily": {
+      "type": "remote",
+      "url": "https://mcp.tavily.com/mcp/",
+      "enabled": true
+    },
+    "thinkui": {
+      "type": "remote",
+      "url": "https://thinkui.xyz/mcp",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer ${THINKUI_API_KEY}"
+      }
+    },
+    "uizze": {
+      "type": "remote",
+      "url": "https://uizze.com/mcp",
       "enabled": true
     },
     "vercel": {

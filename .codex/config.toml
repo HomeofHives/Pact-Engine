@@ -1,7 +1,18 @@
 # BEGIN PACT MANAGED MCP
+[mcp_servers.21st]
+url = "https://21st.dev/api/mcp"
+[mcp_servers.21st.http_headers]
+x-api-key = "${API_KEY_21ST}"
+
+[mcp_servers.betterstack]
+url = "https://mcp.betterstack.com"
+
 [mcp_servers.chrome-devtools]
 command = "npx"
 args = ["-y", "chrome-devtools-mcp@1.13.0"]
+
+[mcp_servers.clerk]
+url = "https://mcp.clerk.com/mcp"
 
 [mcp_servers.cloudflare]
 url = "https://mcp.cloudflare.com/mcp"
@@ -9,6 +20,9 @@ url = "https://mcp.cloudflare.com/mcp"
 [mcp_servers.codegraph]
 command = "npx"
 args = ["-y", "@colbymchenry/codegraph@1.6.2", "serve", "--mcp"]
+
+[mcp_servers.coderabbit]
+url = "https://mcp.coderabbit.ai/"
 
 [mcp_servers.context-mode]
 command = "npx"
@@ -18,9 +32,16 @@ args = ["-y", "context-mode@1.0.169"]
 command = "npx"
 args = ["-y", "@upstash/context7-mcp@1"]
 
+[mcp_servers.docusign]
+url = "https://mcp.docusign.com/mcp"
+
 [mcp_servers.filesystem]
 command = "npx"
 args = ["-y", "@modelcontextprotocol/server-filesystem@2.3.0", "."]
+
+[mcp_servers.firebase]
+command = "npx"
+args = ["-y", "firebase-tools@15.38.1", "mcp"]
 
 [mcp_servers.firecrawl]
 command = "npx"
@@ -32,9 +53,28 @@ FIRECRAWL_API_KEY = "${FIRECRAWL_API_KEY}"
 command = "docker"
 args = ["run", "-i", "--rm", "-e", "GITHUB_PERSONAL_ACCESS_TOKEN", "ghcr.io/github/github-mcp-server"]
 
+[mcp_servers.knowns-ui]
+url = "https://knowns-ui.com/mcp"
+
+[mcp_servers.linear]
+url = "https://mcp.linear.app/mcp"
+
+[mcp_servers.mobbin]
+url = "https://api.mobbin.com/mcp"
+
+[mcp_servers.mongodb-atlas]
+command = "npx"
+args = ["-y", "mongodb-mcp-server@3.4.0"]
+
+[mcp_servers.outclass]
+url = "https://outclass.design/mcp"
+
 [mcp_servers.pact-governance]
 command = "node"
 args = ["mcp/server.js"]
+
+[mcp_servers.parallel]
+url = "https://search.parallel.ai/mcp"
 
 [mcp_servers.playwright]
 command = "npx"
@@ -44,12 +84,33 @@ args = ["@playwright/mcp@0.0.85"]
 command = "npx"
 args = ["-y", "prisma@7.10.1", "mcp"]
 
+[mcp_servers.qodo]
+url = "https://open-aware.qodo.ai/mcp"
+
 [mcp_servers.semgrep]
 command = "uvx"
 args = ["semgrep-mcp"]
 
 [mcp_servers.sentry]
 url = "https://mcp.sentry.dev/sse"
+
+[mcp_servers.sonarqube]
+command = "docker"
+args = ["run", "-i", "--rm", "-e", "SONARQUBE_TOKEN", "-e", "SONARQUBE_URL", "sonarsource/sonarqube-mcp:1.21.0.2975"]
+
+[mcp_servers.supabase]
+url = "https://mcp.supabase.com/mcp"
+
+[mcp_servers.tavily]
+url = "https://mcp.tavily.com/mcp/"
+
+[mcp_servers.thinkui]
+url = "https://thinkui.xyz/mcp"
+[mcp_servers.thinkui.http_headers]
+Authorization = "Bearer ${THINKUI_API_KEY}"
+
+[mcp_servers.uizze]
+url = "https://uizze.com/mcp"
 
 [mcp_servers.vercel]
 url = "https://mcp.vercel.com"

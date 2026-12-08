@@ -1,11 +1,23 @@
 {
   "mcpServers": {
+    "21st": {
+      "serverUrl": "https://21st.dev/api/mcp",
+      "headers": {
+        "x-api-key": "${API_KEY_21ST}"
+      }
+    },
+    "betterstack": {
+      "serverUrl": "https://mcp.betterstack.com"
+    },
     "chrome-devtools": {
       "command": "npx",
       "args": [
         "-y",
         "chrome-devtools-mcp@1.13.0"
       ]
+    },
+    "clerk": {
+      "serverUrl": "https://mcp.clerk.com/mcp"
     },
     "cloudflare": {
       "serverUrl": "https://mcp.cloudflare.com/mcp"
@@ -18,6 +30,9 @@
         "serve",
         "--mcp"
       ]
+    },
+    "coderabbit": {
+      "serverUrl": "https://mcp.coderabbit.ai/"
     },
     "context-mode": {
       "command": "npx",
@@ -33,12 +48,23 @@
         "@upstash/context7-mcp@1"
       ]
     },
+    "docusign": {
+      "serverUrl": "https://mcp.docusign.com/mcp"
+    },
     "filesystem": {
       "command": "npx",
       "args": [
         "-y",
         "@modelcontextprotocol/server-filesystem@2.3.0",
         "."
+      ]
+    },
+    "firebase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firebase-tools@15.38.1",
+        "mcp"
       ]
     },
     "firecrawl": {
@@ -62,11 +88,33 @@
         "ghcr.io/github/github-mcp-server"
       ]
     },
+    "knowns-ui": {
+      "serverUrl": "https://knowns-ui.com/mcp"
+    },
+    "linear": {
+      "serverUrl": "https://mcp.linear.app/mcp"
+    },
+    "mobbin": {
+      "serverUrl": "https://api.mobbin.com/mcp"
+    },
+    "mongodb-atlas": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mongodb-mcp-server@3.4.0"
+      ]
+    },
+    "outclass": {
+      "serverUrl": "https://outclass.design/mcp"
+    },
     "pact-governance": {
       "command": "node",
       "args": [
         "mcp/server.js"
       ]
+    },
+    "parallel": {
+      "serverUrl": "https://search.parallel.ai/mcp"
     },
     "playwright": {
       "command": "npx",
@@ -82,6 +130,9 @@
         "mcp"
       ]
     },
+    "qodo": {
+      "serverUrl": "https://open-aware.qodo.ai/mcp"
+    },
     "semgrep": {
       "command": "uvx",
       "args": [
@@ -90,6 +141,34 @@
     },
     "sentry": {
       "serverUrl": "https://mcp.sentry.dev/sse"
+    },
+    "sonarqube": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "SONARQUBE_TOKEN",
+        "-e",
+        "SONARQUBE_URL",
+        "sonarsource/sonarqube-mcp:1.21.0.2975"
+      ]
+    },
+    "supabase": {
+      "serverUrl": "https://mcp.supabase.com/mcp"
+    },
+    "tavily": {
+      "serverUrl": "https://mcp.tavily.com/mcp/"
+    },
+    "thinkui": {
+      "serverUrl": "https://thinkui.xyz/mcp",
+      "headers": {
+        "Authorization": "Bearer ${THINKUI_API_KEY}"
+      }
+    },
+    "uizze": {
+      "serverUrl": "https://uizze.com/mcp"
     },
     "vercel": {
       "serverUrl": "https://mcp.vercel.com"
