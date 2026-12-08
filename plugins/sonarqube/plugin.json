@@ -1,0 +1,26 @@
+{
+  "id": "sonarqube",
+  "version": "1.21.0",
+  "type": "external-docker",
+  "description": "Official SonarSource SonarQube MCP server for code quality issues, security hotspots, coverage, duplications, and SCA dependency risks.",
+  "source": "github.com/SonarSource/sonarqube-mcp-server",
+  "license": "LGPL-3.0",
+  "profiles": ["security", "cybersecurity", "development", "production", "full"],
+  "mcp": {
+    "command": "docker",
+    "args": [
+      "run",
+      "-i",
+      "--rm",
+      "-e",
+      "SONARQUBE_TOKEN",
+      "-e",
+      "SONARQUBE_URL",
+      "sonarsource/sonarqube-mcp:1.21.0.2975"
+    ]
+  },
+  "skills": [],
+  "transport": "docker run sonarsource/sonarqube-mcp:1.21.0.2975 (stdio)",
+  "auth": "SONARQUBE_TOKEN and SONARQUBE_URL exported in shell environment; never stored in repository files.",
+  "enforcement": "Read-only issue and quality-gate inspection by default; report findings per workflows/code-review.md before editing."
+}

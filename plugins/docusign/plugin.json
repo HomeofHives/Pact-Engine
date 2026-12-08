@@ -1,0 +1,17 @@
+{
+  "id": "docusign",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official DocuSign hosted MCP server for template-based agreement workflows, envelopes, and signing status.",
+  "source": "developers.docusign.com/platform/mcp-server",
+  "license": "Proprietary (Hosted MCP)",
+  "profiles": ["production", "development", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.docusign.com/mcp"
+  },
+  "skills": [],
+  "transport": "https://mcp.docusign.com/mcp (Streamable HTTP)",
+  "auth": "OAuth via compatible MCP harness; never store tokens in repository files.",
+  "enforcement": "Read-only envelope inspection by default; sending agreements or voiding envelopes requires explicit user authorization per AGENTS.md §21-22."
+}

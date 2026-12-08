@@ -1,0 +1,17 @@
+{
+  "id": "betterstack",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official Better Stack hosted MCP server for logs, metrics, traces/spans, exception triage, uptime monitors, and dashboards.",
+  "source": "github.com/BetterStackHQ",
+  "license": "MIT",
+  "profiles": ["observability", "production", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.betterstack.com"
+  },
+  "skills": [],
+  "transport": "https://mcp.betterstack.com (Streamable HTTP)",
+  "auth": "OAuth via compatible MCP harness (Claude Code, Antigravity, Codex, OpenCode); never store tokens in repository files.",
+  "enforcement": "Read-only telemetry and incident inspection by default; creating monitors, alerts, or modifying dashboards requires explicit user authorization per AGENTS.md §21-22."
+}

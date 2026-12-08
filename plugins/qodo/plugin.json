@@ -1,0 +1,17 @@
+{
+  "id": "qodo",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official Qodo Context Engine (Open Aware) MCP server for deep repository context, code review, and codebase wisdom.",
+  "source": "github.com/qodo-ai/open-aware",
+  "license": "Apache-2.0",
+  "profiles": ["development", "github", "ai-ml", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://open-aware.qodo.ai/mcp"
+  },
+  "skills": [],
+  "transport": "https://open-aware.qodo.ai/mcp (Streamable HTTP)",
+  "auth": "Public tier or Qodo API key via https://sdk.qodo.ai/v1/tools/mcp/; never store keys in repository files.",
+  "enforcement": "Verify Qodo review suggestions against local code before applying edits."
+}

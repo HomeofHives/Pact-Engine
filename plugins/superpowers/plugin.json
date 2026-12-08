@@ -1,0 +1,25 @@
+{
+  "id": "superpowers",
+  "version": "1.0.0",
+  "type": "skill-catalog",
+  "description": "Superpowers engineering workflow skills — brainstorming, planning, TDD, systematic debugging, git worktrees, subagent-driven development, and code review gates.",
+  "source": "github.com/obra/superpowers",
+  "license": "MIT",
+  "profiles": ["core", "development", "ai-ml", "production", "full"],
+  "skills": [
+    "brainstorming",
+    "dispatching-parallel-agents",
+    "executing-plans",
+    "finishing-a-development-branch",
+    "receiving-code-review",
+    "requesting-code-review",
+    "subagent-driven-development",
+    "systematic-debugging",
+    "test-driven-development",
+    "using-git-worktrees",
+    "using-superpowers",
+    "verification-before-completion",
+    "writing-plans",
+    "writing-skills"
+  ]
+}

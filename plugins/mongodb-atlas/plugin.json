@@ -1,0 +1,17 @@
+{
+  "id": "mongodb-atlas",
+  "version": "3.4.0",
+  "type": "external-npx",
+  "description": "Official MongoDB MCP server for MongoDB databases and Atlas cluster operations, schema inspection, and queries.",
+  "source": "github.com/mongodb-js/mongodb-mcp-server",
+  "license": "Apache-2.0",
+  "profiles": ["backend", "db", "development", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "mongodb-mcp-server@3.4.0"]
+  },
+  "skills": [],
+  "transport": "stdio (npx mongodb-mcp-server@3.4.0)",
+  "auth": "MDB_MCP_CONNECTION_STRING or Atlas service-account env vars; never store credentials in repository files.",
+  "enforcement": "Read-only queries by default; write operations, index drops, or cluster mutations require explicit user authorization per AGENTS.md §22."
+}

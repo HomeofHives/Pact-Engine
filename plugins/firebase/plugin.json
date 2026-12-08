@@ -1,0 +1,17 @@
+{
+  "id": "firebase",
+  "version": "15.38.1",
+  "type": "external-npx",
+  "description": "Official Firebase CLI MCP server for Firebase projects, Auth, Firestore, Hosting, and Security Rules.",
+  "source": "github.com/firebase/firebase-tools",
+  "license": "MIT",
+  "profiles": ["backend", "db", "cloud", "development", "full"],
+  "mcp": {
+    "command": "npx",
+    "args": ["-y", "firebase-tools@15.38.1", "mcp"]
+  },
+  "skills": ["firebase", "firebase-basics"],
+  "transport": "stdio (npx firebase-tools@15.38.1 mcp)",
+  "auth": "Local Firebase CLI login (`firebase login`); never store service account keys in repository files.",
+  "enforcement": "Read-only inspection by default; deploying rules, hosting, or mutating production data requires explicit user authorization per AGENTS.md §21-22."
+}

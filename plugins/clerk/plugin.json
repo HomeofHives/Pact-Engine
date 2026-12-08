@@ -1,0 +1,17 @@
+{
+  "id": "clerk",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official Clerk hosted MCP server for inspecting applications, users, organizations, domains, and SDK snippets.",
+  "source": "github.com/clerk/mcp-tools",
+  "license": "MIT",
+  "profiles": ["backend", "frontend", "web", "development", "security", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.clerk.com/mcp"
+  },
+  "skills": ["clerk-auth"],
+  "transport": "https://mcp.clerk.com/mcp (Streamable HTTP)",
+  "auth": "OAuth via compatible MCP harness; never store Clerk secret keys in repository files (docs/harness-adapter.md §9).",
+  "enforcement": "Read-only inspection by default; user, organization, or production instance mutations require explicit user authorization per AGENTS.md §21-22."
+}
