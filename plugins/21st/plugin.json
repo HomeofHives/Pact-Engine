@@ -1,0 +1,19 @@
+{
+  "id": "21st-mcp",
+  "version": "1.18.1",
+  "type": "external-http",
+  "description": "21st.dev Magic / 21st MCP server for searching, generating, and retrieving React, Tailwind CSS, and shadcn/ui components, themes, and SVG logos.",
+  "source": "21st.dev/mcp (@21st-dev/cli)",
+  "license": "MIT",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://21st.dev/api/mcp",
+    "headers": {
+      "x-api-key": "${API_KEY_21ST}"
+    }
+  },
+  "transport": "https://21st.dev/api/mcp (Streamable HTTP)",
+  "auth": "Requires API_KEY_21ST environment variable from https://21st.dev/mcp (or `npx @21st-dev/cli@1.18.1 login`). Never commit API keys.",
+  "enforcement": "Use retrieved components as workspace source files; verify dependencies, accessibility, and design tokens before merging."
+}

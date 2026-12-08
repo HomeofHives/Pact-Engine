@@ -1,0 +1,15 @@
+{
+  "id": "elephant-goldfish-model",
+  "version": "0.1.1",
+  "type": "agent-and-skill-catalog",
+  "description": "Elephant-Goldfish Model (EGM) by Google — develop ideas with context and review documents with fresh-context Goldfish reviewers.",
+  "source": "github.com/google/elephant-goldfish-model",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Google",
+    "url": "https://github.com/google"
+  },
+  "homepage": "https://egm.dev",
+  "repository": "https://github.com/google/elephant-goldfish-model",
+  "profiles": ["full", "development", "production", "design", "ai-ml", "cybersecurity"]
+}

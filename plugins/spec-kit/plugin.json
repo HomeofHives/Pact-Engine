@@ -1,0 +1,20 @@
+{
+  "id": "spec-kit",
+  "version": "1.0.0",
+  "type": "skill-catalog",
+  "description": "GitHub Spec Kit (Spec-Driven Development) — 9 workflow skills (constitution, specify, clarify, plan, tasks, checklist, analyze, implement, converge) plus SDD templates and helper scripts.",
+  "source": "github.com/github/spec-kit",
+  "license": "MIT",
+  "profiles": ["development", "ai-ml", "production", "full"],
+  "skills": [
+    "speckit-analyze",
+    "speckit-checklist",
+    "speckit-clarify",
+    "speckit-constitution",
+    "speckit-converge",
+    "speckit-implement",
+    "speckit-plan",
+    "speckit-specify",
+    "speckit-tasks"
+  ]
+}

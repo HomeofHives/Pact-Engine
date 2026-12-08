@@ -1,0 +1,17 @@
+{
+  "id": "uizze-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "UIZZE design skills (anti-ui-slop, image-to-ui, ui-design, ui-radar, uizze-ui) and optional hosted MCP server for app screens, design systems, fonts, and motion references.",
+  "source": "github.com/uizze/uizze",
+  "license": "MIT",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://uizze.com/mcp"
+  },
+  "skills": ["anti-ui-slop", "image-to-ui", "ui-design", "ui-radar", "uizze-ui"],
+  "transport": "https://uizze.com/mcp (Streamable HTTP)",
+  "auth": "Core skills work offline without auth; optional MCP auth via https://uizze.com/mcp.",
+  "enforcement": "Run anti-ui-slop as a quality gate before completing frontend tasks."
+}

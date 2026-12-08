@@ -1,0 +1,17 @@
+{
+  "id": "knowns-ui-mcp",
+  "version": "0.9.7",
+  "type": "external-http",
+  "description": "Knowns UI kit and shadcn registry for AI products: agent views, traces, approvals, chat, blocks, and strict motion tokens.",
+  "source": "github.com/knowns-dev/knowns-ui",
+  "license": "MIT",
+  "profiles": ["design", "frontend", "web", "development", "ai-ml", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://knowns-ui.com/mcp"
+  },
+  "skills": ["knowns-ui"],
+  "transport": "https://knowns-ui.com/mcp (Streamable HTTP)",
+  "auth": "Public Free registry lookup; optional Pro key via KNOWNS_LICENSE_KEY in local environment (never store keys in repo).",
+  "enforcement": "Copy components via shadcn/knowns-ui CLI into project codebase; inspect props and dependencies before installing."
+}

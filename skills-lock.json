@@ -10,30 +10,1917 @@
     "verification"
   ],
   "skills": {
-    "agent-browser": { "source": "vercel-labs/agent-browser", "sourceType": "github" },
-    "ecc-agents": { "source": "affaan-m/everything-claude-code", "sourceType": "github", "license": "MIT" },
-    "banner-design": { "source": "flowpilot-import/banner-design", "sourceType": "local" },
-    "brand": { "source": "flowpilot-import/brand", "sourceType": "local" },
-    "design": { "source": "flowpilot-import/design", "sourceType": "local" },
-    "design-system": { "source": "flowpilot-import/design-system", "sourceType": "local" },
-    "fastify-best-practices": { "source": "mcollina/skills", "sourceType": "github" },
-    "frontend-design": { "source": "anthropics/skills", "sourceType": "github" },
-    "prisma-cli": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-client-api": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-compute": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-database-setup": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-driver-adapter-implementation": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-mongodb-upgrade": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-postgres": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-postgres-setup": { "source": "prisma/skills", "sourceType": "github" },
-    "prisma-upgrade-v7": { "source": "prisma/skills", "sourceType": "github" },
-    "redesign-existing-projects": { "source": "leonxlnx/taste-skill", "sourceType": "github" },
-    "rederive": { "source": "EricJujianZou/rederive", "sourceType": "github" },
-    "redrive": { "source": "EricJujianZou/rederive", "sourceType": "github" },
-    "shadcn": { "source": "shadcn-ui/ui", "sourceType": "github" },
-    "slides": { "source": "flowpilot-import/slides", "sourceType": "local" },
-    "ui-styling": { "source": "flowpilot-import/ui-styling", "sourceType": "local" },
-    "ui-ux-pro-max": { "source": "flowpilot-import/ui-ux-pro-max", "sourceType": "local" },
-    "vercel-react-best-practices": { "source": "vercel-labs/agent-skills", "sourceType": "github" }
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
+    "ecc-agents": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "egm-bootstrap": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "egm-brainstorm": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "egm-draft": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "egm-drift-report": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "egm-resolve": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "egm-review": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "egm-review-loop": {
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "banner-design": {
+      "source": "flowpilot-import/banner-design",
+      "sourceType": "local"
+    },
+    "brand": {
+      "source": "flowpilot-import/brand",
+      "sourceType": "local"
+    },
+    "design": {
+      "source": "flowpilot-import/design",
+      "sourceType": "local"
+    },
+    "design-system": {
+      "source": "flowpilot-import/design-system",
+      "sourceType": "local"
+    },
+    "fastify-best-practices": {
+      "source": "mcollina/skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "prisma-cli": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-client-api": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-compute": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-database-setup": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-driver-adapter-implementation": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-mongodb-upgrade": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-postgres": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-postgres-setup": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "prisma-upgrade-v7": {
+      "source": "prisma/skills",
+      "sourceType": "github"
+    },
+    "redesign-existing-projects": {
+      "source": "leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "rederive": {
+      "source": "EricJujianZou/rederive",
+      "sourceType": "github"
+    },
+    "redrive": {
+      "source": "EricJujianZou/rederive",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    },
+    "slides": {
+      "source": "flowpilot-import/slides",
+      "sourceType": "local"
+    },
+    "ui-styling": {
+      "source": "flowpilot-import/ui-styling",
+      "sourceType": "local"
+    },
+    "ui-ux-pro-max": {
+      "source": "flowpilot-import/ui-ux-pro-max",
+      "sourceType": "local"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "accessibility": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "agent-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "agent-md-refactor": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "agirails-agent-payments": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "algolia-search": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "android-cicd": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "angular": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "api-design-principles": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "api-documentation-generator": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "api-integration-specialist": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "api-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "architecture": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "architecture-decision-records": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "architecture-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "artifacts-builder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "async-python-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "avalonia-layout-zafiro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "avalonia-viewmodels-zafiro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "avalonia-zafiro-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "aws-serverless": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "azure-functions": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "backend-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "backend-dev-guidelines": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "bash-linux": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "bash-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "bleu": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "brainstorming": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "brightdata-local-search": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "bullmq-specialist": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "bun-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "c-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-backend-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-clickhouse-io": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-coding-standards": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-continuous-learning": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-frontend-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-project-guidelines-example": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-security-review": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cc-skill-strategic-compact": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "changelog-generator": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "claude-api": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "claude-opus-4-5-migration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "clean-code": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "clerk-auth": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cloud-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cloud-devops": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cloud-run-basics": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cloudflare-deploy": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cocoindex": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "code-review-checklist": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "code-reviewer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "codex": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "codex-review": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "command-creator": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "command-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "context-architecture": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "convex": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "core-components": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "core-web-vitals": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "cpp-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "create-plan": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "csharp-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "database-design": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "database-schema-designer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "dependency-updater": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "deployment-procedures": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "design-system-starter": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "developer-growth-analysis": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "devops-iac-engineer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "dispatching-parallel-agents": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "django-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "docker-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "domain-driven-design": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "dotnet-backend": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "e2e-testing-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "elixir-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "environment-setup-guide": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "error-resolver": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "eval-genius": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "event-sourcing-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "executing-plans": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "fastapi-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "fastmcp-server": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "feature-design-assistant": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "finishing-a-development-branch": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "firebase": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "firebase-basics": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "flutter-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "frontend-dev-guidelines": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "gcp-cloud-run": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "gh-address-comments": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "gh-fix-ci": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "git-commit-helper": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "git-pushing": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "github-actions-creator": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "github-workflow-automation": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "gke-basics": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "golang-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "google-cloud-networking-observability": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "google-cloud-onboarding": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "google-cloud-waf-cost-optimization": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "google-cloud-waf-reliability": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "grafana-dashboards": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "graphql": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "graphql-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "haskell-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "helm-chart-scaffolding": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "heygen-best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "hook-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "hubspot-integration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "i18n-localization": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "incident-responder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "internet-court": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "it-operations": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "java-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "javascript-mastery": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "javascript-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "javascript-testing-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "jupyter-notebook": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "k6-load-testing": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "kotlin-coroutines-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "kubernetes-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "laravel-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "lint-and-validate": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "linux-shell-scripting": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "manifest": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "mcp-builder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "mcp-integration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "mermaid-diagram-specialist": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "microservices-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "monorepo-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "moodle-external-api-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "move-code-quality": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "mui": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "neon-postgres": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "nestjs-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "netlify-deploy": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "nextjs-best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "nextjs-supabase-auth": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "nodejs-backend-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "nodejs-best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "nosql-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "observability-engineer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "openapi-to-typescript": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "performance": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "performance-profiling": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "php-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "plaid-fintech": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "platform-oauth-linked-billing": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "playwright": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "playwright-e2e-builder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "playwright-java": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "plugin-forge": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "plugin-settings": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "plugin-structure": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "postgres-best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "powershell-windows": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "prisma-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "production-code-audit": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "prometheus-configuration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "pudu-task-telemetry": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "python-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "python-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "python-testing-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "react-best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "react-dev": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "react-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "react-ui-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "react-useeffect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "receiving-code-review": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "render-deploy": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "requesting-code-review": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "ruby-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "rust-cli-builder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "rust-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "saas-multi-tenant": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "salesforce-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "scala-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "screenshot-feature-extractor": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "security-compliance": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-backend": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-computer-vision": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-data-engineer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-data-scientist": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-devops": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-frontend": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-fullstack": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-ml-engineer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-prompt-engineer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-qa": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-secops": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "senior-security": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "seo": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "server-management": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "skill-creation-guide": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "skill-creator": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "skill-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "skill-installer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "software-architecture": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "stripe-integration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "subagent-driven-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "swarmvault": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "swift-concurrency-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "systematic-debugging": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "task-execution-engine": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "tdd-orchestrator": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "tdd-workflow": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "technical-debt-auditor": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "telegram-bot-builder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "terraform-specialist": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "test-detect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "test-driven-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "test-fixing": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "testing-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "typescript-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "typescript-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "using-git-worktrees": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "using-superpowers": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "vercel-deploy": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "vercel-deployment": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "verification-before-completion": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "web-artifacts-builder": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "web-quality-audit": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "web-to-markdown": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "webapp-testing": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "witness": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "workspace-orchestration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "worktree-guide": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "writing-plans": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "writing-skills": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "zapier-workflows": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "development"
+    },
+    "astro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "blockrun": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "building-blog": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "chrome-extension-developer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "drizzle-orm-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "electron-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "exa-search": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "expo-deployment": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "fastapi-endpoint": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "firecrawl-scraper": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "hono": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "keenable-search": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "nextjs-app-router-patterns": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "progressive-web-app": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "react-component-performance": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "react-native-architecture": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "react-state-management": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "roier-seo": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "segment-cdp": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "shopify-apps": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "shopify-development": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "sveltekit": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "tailwind-design-system": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "tanstack-query-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "tavily-web": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "upstash-qstash": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "web-performance-optimization": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "zod-validation-expert": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "zustand-store-ts": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "web-development"
+    },
+    "alloydb-basics": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "bigquery-basics": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "cloud-sql-basics": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "database-architect": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "database-migration": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "database-optimizer": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "neon-instagres": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "postgres-schema-design": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "postgresql": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "postgresql-optimization": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "readonly-sql-guard": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "sql-pro": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "using-neon": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "license": "MIT",
+      "category": "database"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "license": "Apache-2.0"
+    },
+    "knowns-ui": {
+      "source": "knowns-dev/knowns-ui",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "transitions-dev": {
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "license": "Transitions.dev-License"
+    },
+    "transitions-polish": {
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "license": "Transitions.dev-License"
+    },
+    "transitions-ui-generation": {
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "license": "Transitions.dev-License"
+    },
+    "mobbin-best-practices": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "plain-writing": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "redesign-screen": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "search": {
+      "source": "mobbin/skills",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-analyze": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-checklist": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-clarify": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-constitution": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-converge": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-implement": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-plan": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-specify": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "speckit-tasks": {
+      "source": "github/spec-kit",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "anti-ui-slop": {
+      "source": "uizze/uizze",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "image-to-ui": {
+      "source": "uizze/uizze",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "ui-design": {
+      "source": "uizze/uizze",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "ui-radar": {
+      "source": "uizze/uizze",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "uizze-ui": {
+      "source": "uizze/uizze",
+      "sourceType": "github",
+      "license": "MIT"
+    },
+    "taste-skill": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "license": "MIT"
+    }
   }
 }

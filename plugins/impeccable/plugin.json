@@ -1,0 +1,10 @@
+{
+  "id": "impeccable",
+  "version": "4.13.1",
+  "type": "agent-and-skill-catalog",
+  "description": "Design fluency for frontend development by Paul Bakaus — 1 skill with 24 commands, curated anti-pattern detection, and 5 specialist design review subagents.",
+  "source": "github.com/pbakaus/impeccable",
+  "license": "Apache-2.0",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "skills": ["impeccable"]
+}

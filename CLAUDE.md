@@ -19,9 +19,10 @@ Pact is a contract-driven context scoping, runtime guardrails, and multi-harness
 - `/security-review`: Scoped security review and OWASP vulnerability analysis (`.claude/skills/security-review/SKILL.md`).
 - `/repo-audit`: Whole-repository architecture and code quality audit (`.claude/skills/repo-audit/SKILL.md`).
 - `/pr-description`: Scoped PR title and description drafting (`.claude/skills/pr-description/SKILL.md`).
+- `/egm-brainstorm`, `/egm-draft`, `/egm-review`, `/egm-review-loop`, `/egm-bootstrap`, `/egm-drift-report`, `/egm-resolve`: Elephant-Goldfish Model (EGM) ideation, drafting, drift detection, and 5-phase fresh-context Goldfish peer review (`.claude/skills/egm-*/SKILL.md`, standards in `plugins/egm/resources/document_standards/`).
 
 ## Specialized Sub-Agents (`.claude/agents/` and `~/.claude/agents/`)
-All 78 specialist personas are registered as custom subagents in `.claude/agents/` and `~/.claude/agents/`.
+All 88 specialist personas (78 Pact/ECC + 10 EGM Goldfish reviewers) are registered as custom subagents in `.claude/agents/` and `~/.claude/agents/`.
 - **Discovery Note**: `/list-agents` in Claude Code only displays active running teammate daemon sessions. To inspect configured subagent templates, use `/agents` or ask Claude in chat.
 - **Invocation**: Claude Code invokes these subagents dynamically via the built-in `Agent` tool (`subagent_type: "<name>"`) or upon user prompt (e.g. "Use planner to map out...", "Run security-reviewer on...").
 - **Key Sub-Agents**:

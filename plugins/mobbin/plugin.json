@@ -1,0 +1,17 @@
+{
+  "id": "mobbin-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official Mobbin MCP server and design-research skills for searching real-world mobile and web app screens, user flows, and UI sections.",
+  "source": "github.com/mobbin/skills",
+  "license": "MIT",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://api.mobbin.com/mcp"
+  },
+  "skills": ["mobbin-best-practices", "plain-writing", "redesign-screen", "search"],
+  "transport": "https://api.mobbin.com/mcp (Streamable HTTP)",
+  "auth": "OAuth via compatible MCP harness (requires active paid Mobbin plan); never store tokens in repo.",
+  "enforcement": "Read mobbin-best-practices before invoking Mobbin search tools; use plain-writing when formatting Mobbin reports."
+}

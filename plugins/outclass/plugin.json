@@ -1,0 +1,16 @@
+{
+  "id": "outclass-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Outclass MCP server for generating UI screens and layouts and exporting them as editable Figma layers.",
+  "source": "outclass.design/mcp",
+  "license": "Proprietary-Service",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://outclass.design/mcp"
+  },
+  "transport": "https://outclass.design/mcp (Streamable HTTP)",
+  "auth": "OAuth / account session via https://outclass.design; never store tokens in repo.",
+  "enforcement": "Use for UI screen generation and Figma export workflows."
+}

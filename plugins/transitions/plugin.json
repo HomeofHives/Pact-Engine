@@ -1,0 +1,10 @@
+{
+  "id": "transitions",
+  "version": "1.0.0",
+  "type": "skill-catalog",
+  "description": "Transitions.dev UI motion agent skills and motion-token polish rules (duration, distance, scale, blur, easing, and UI generation effects).",
+  "source": "github.com/Jakubantalik/transitions.dev",
+  "license": "Transitions.dev-License",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "skills": ["transitions-dev", "transitions-polish", "transitions-ui-generation"]
+}

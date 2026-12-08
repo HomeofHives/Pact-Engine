@@ -1,0 +1,19 @@
+{
+  "id": "thinkui-mcp",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "ThinkUI MCP server providing structured UI/UX screen patterns, components, typography guidelines, and animated icon references.",
+  "source": "thinkui.xyz/mcp",
+  "license": "Proprietary-Service",
+  "profiles": ["design", "frontend", "web", "development", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://thinkui.xyz/mcp",
+    "headers": {
+      "Authorization": "Bearer ${THINKUI_API_KEY}"
+    }
+  },
+  "transport": "https://thinkui.xyz/mcp (Streamable HTTP)",
+  "auth": "Requires THINKUI_API_KEY environment variable from https://thinkui.xyz. Never commit API keys.",
+  "enforcement": "Use ThinkUI references to ground layout and component structure; adapt code to local project tokens."
+}

@@ -145,3 +145,32 @@ When complex tasks benefit from fine-grained delegation, the primary role may de
 | `security-reviewer` | Security | `cybersecurity` | Scans for OWASP vulnerabilities, injection, secrets, and auth flaws |
 | `e2e-runner` | Developer / Reviewer | `production`, `development` | Executes automated end-to-end integration and user-path tests |
 | `doc-updater` | Reviewer / Developer | `development` | Synchronizes architecture decisions, APIs, and README documentation |
+
+## Elephant-Goldfish Model (EGM) Sub-Agent Delegations
+
+Fresh-context Goldfish reviewers and orchestrators from `google/elephant-goldfish-model` (Apache-2.0):
+
+| Specialist | Parent Role | Domain | Responsibility |
+| :--- | :--- | :--- | :--- |
+| `egm-zoom-out` | Architect | `development`, `ai-ml` | Skeptical Architect auditing simplicity, minimalism, YAGNI, and reuse |
+| `egm-comprehension` | Reviewer | `development`, `ai-ml` | Naive Reader auditing documents for undefined terms and clarity gaps |
+| `egm-design` | Architect / Security | `development`, `production` | Hostile Design Critic auditing scalability, economics, and risks |
+| `egm-implementation-readiness` | Architect / Developer | `development`, `production` | Pragmatic Tech Lead verifying actionable implementation plans |
+| `egm-codebase-details` | Reviewer | `development` | Pedantic Technical Quality Auditor verifying codebase accuracy |
+| `egm-inventive-catalyst` | Architect | `ai-ml`, `development` | TRIZ inventive problem-solving critic eliminating system contradictions |
+| `egm-structural` | Reviewer | `design`, `development` | Structural Layout Validator checking heading hierarchy and templates |
+| `egm-style` | Reviewer | `design`, `development` | Technical Copy Editor enforcing precision, brevity, and objective tone |
+| `egm-synthesizer` | Architect | `ai-ml`, `development` | Intermediate Swarm Compiler deduplicating findings across Goldfish reviews |
+| `egm-bootstrap-orchestrator` | Architect | `development` | Orchestrates directory README documentation and worker partitions |
+
+## Impeccable Sub-Agent Delegations
+
+Specialist frontend/design subagents from `pbakaus/impeccable` (Apache-2.0):
+
+| Specialist | Parent Role | Domain | Responsibility |
+| :--- | :--- | :--- | :--- |
+| `impeccable-asset-producer` | Developer | `design` | Produces and optimizes visual/UI assets aligned with brand tokens |
+| `impeccable-documenter` | Reviewer | `design`, `development` | Documents UI design decisions, tokens, and component contracts |
+| `impeccable-finish-reviewer` | Reviewer | `design` | Reviews final visual polish, typography, spacing, and anti-patterns |
+| `impeccable-manual-edit-applier` | Developer | `design` | Applies targeted visual/CSS edits from design critique notes |
+| `impeccable-motion-reviewer` | Reviewer | `design` | Audits UI animations, easing, duration tokens, and reduced-motion rules |
