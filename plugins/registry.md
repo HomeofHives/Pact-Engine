@@ -47,6 +47,30 @@ no-secrets-in-repo rule.
   MIT, Streamable HTTP). Production crash reports, error breadcrumb tracing,
   issue triage, and release health monitoring.
 - **ecc**: `affaan-m/everything-claude-code` (MIT). Universal Agent OS bundling 72 specialized subagents across planning, development, debugging, security, and architecture.
+- **elephant-goldfish-model** (`egm`): `google/elephant-goldfish-model` (Apache-2.0). Architectural thinking and review system implementing the Elephant-Goldfish Model: structured drafting, drift detection, and 5-phase fresh-context Goldfish peer reviews.
+- **impeccable**: `pbakaus/impeccable` (Apache-2.0). Frontend design fluency skill (`/impeccable`), curated anti-pattern detection, and 5 specialist design/motion/asset subagents.
+- **knowns-ui**: `knowns-dev/knowns-ui` (MIT, Streamable HTTP `https://knowns-ui.com/mcp`). React/Tailwind v4 shadcn registry for AI products (agent views, traces, approvals, chat, and motion tokens) + `knowns-ui` skill.
+- **transitions**: `Jakubantalik/transitions.dev` (Transitions.dev License / MIT tooling). Motion-token polish, production CSS transitions, and AI-generation UI effects (`transitions-dev`, `transitions-polish`, `transitions-ui-generation`).
+- **21st**: `21st.dev/mcp` (`@21st-dev/cli`, MIT, Streamable HTTP `https://21st.dev/api/mcp`). React, Tailwind CSS, and shadcn/ui component search, theme retrieval, and SVG logos (requires `API_KEY_21ST`).
+- **mobbin**: `mobbin/skills` (MIT, Streamable HTTP `https://api.mobbin.com/mcp`). Official Mobbin MCP server and design-research skills (`mobbin-best-practices`, `plain-writing`, `redesign-screen`, `search`).
+- **spec-kit**: `github/spec-kit` (MIT). Specification-Driven Development (SDD) toolkit bundling 9 workflow skills (`speckit-constitution`, `speckit-specify`, `speckit-clarify`, `speckit-plan`, `speckit-tasks`, `speckit-checklist`, `speckit-analyze`, `speckit-implement`, `speckit-converge`) plus templates and scripts.
+- **thinkui**: `thinkui.xyz/mcp` (Streamable HTTP `https://thinkui.xyz/mcp`). ThinkUI MCP server for UI/UX screen patterns, components, typography, and animated icons (requires `THINKUI_API_KEY`).
+- **uizze**: `uizze/uizze` (MIT, Streamable HTTP `https://uizze.com/mcp`). UIZZE anti-slop design skills (`anti-ui-slop`, `image-to-ui`, `ui-design`, `ui-radar`, `uizze-ui`) and optional design-system MCP server.
+- **outclass**: `outclass.design/mcp` (Streamable HTTP `https://outclass.design/mcp`). Outclass MCP server for generating UI screens and exporting editable Figma layers.
+- **taste-skill**: `Leonxlnx/taste-skill` (MIT). Art direction, reference-driven UI design, anti-slop rules, and real browser verification (`taste-skill`, `redesign-existing-projects`).
+- **betterstack**: `BetterStackHQ` (MIT, Streamable HTTP `https://mcp.betterstack.com`). Logs, metrics, traces/spans, exception triage, uptime monitors, and dashboards.
+- **clerk**: `clerk/mcp-tools` (MIT, Streamable HTTP `https://mcp.clerk.com/mcp`). Clerk applications, users, organizations, domains, and SDK snippets (`clerk-auth`).
+- **coderabbit**: `coderabbitai/skills` (Apache-2.0, Streamable HTTP `https://mcp.coderabbit.ai/`). CodeRabbit PR review threads, Deep Scan findings, and security triage (`code-reviewer`).
+- **docusign**: `developers.docusign.com/platform/mcp-server` (Proprietary Hosted MCP, Streamable HTTP `https://mcp.docusign.com/mcp`). DocuSign templates, envelopes, and signing status.
+- **firebase**: `firebase/firebase-tools` (`15.38.1`, MIT, npx). Firebase projects, Auth, Firestore, Hosting, and Security Rules (`firebase`, `firebase-basics`).
+- **linear**: `linear.app/docs/mcp` (Proprietary Hosted MCP, Streamable HTTP `https://mcp.linear.app/mcp`). Linear issues, projects, cycles, and roadmaps.
+- **mongodb-atlas**: `mongodb-js/mongodb-mcp-server` (`3.4.0`, Apache-2.0, npx). MongoDB databases and Atlas cluster operations.
+- **parallel**: `parallel-web/search-mcp` (MIT, Streamable HTTP `https://search.parallel.ai/mcp`). Live web search and page content fetching.
+- **qodo**: `qodo-ai/open-aware` (Apache-2.0, Streamable HTTP `https://open-aware.qodo.ai/mcp`). Qodo Context Engine for deep repository context and code review.
+- **sonarqube**: `SonarSource/sonarqube-mcp-server` (`1.21.0.2975`, LGPL-3.0, Docker). SonarQube code quality issues, security hotspots, coverage, and SCA dependency risks.
+- **supabase**: `supabase/mcp` (Apache-2.0, Streamable HTTP `https://mcp.supabase.com/mcp`). Supabase Postgres schema, migrations, SQL execution, Edge Functions, and logs (`supabase-postgres-best-practices`, `nextjs-supabase-auth`).
+- **superpowers**: `obra/superpowers` (MIT). Engineering workflow skill catalog (`brainstorming`, `writing-plans`, `executing-plans`, `systematic-debugging`, `test-driven-development`, `using-superpowers`, etc.).
+- **tavily**: `tavily-ai/tavily-mcp` (MIT, Streamable HTTP `https://mcp.tavily.com/mcp/`). Live web search, content extraction, and crawling (`tavily-web`).
 
 ## Provenance Policy
 

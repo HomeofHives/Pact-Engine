@@ -1,0 +1,17 @@
+{
+  "id": "linear",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official Linear hosted MCP server for inspecting and managing issues, projects, cycles, and roadmaps.",
+  "source": "linear.app/docs/mcp",
+  "license": "Proprietary (Hosted MCP)",
+  "profiles": ["development", "production", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.linear.app/mcp"
+  },
+  "skills": [],
+  "transport": "https://mcp.linear.app/mcp (Streamable HTTP)",
+  "auth": "OAuth 2.1 via compatible MCP harness; never store Linear API keys in repository files.",
+  "enforcement": "Read-only issue inspection by default; creating or mutating issues and projects requires explicit user authorization per AGENTS.md §21."
+}

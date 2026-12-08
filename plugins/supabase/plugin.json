@@ -1,0 +1,17 @@
+{
+  "id": "supabase",
+  "version": "1.0.0",
+  "type": "external-http",
+  "description": "Official Supabase hosted MCP server for Postgres schema, migrations, SQL execution, Edge Functions, branches, and logs.",
+  "source": "github.com/supabase/mcp",
+  "license": "Apache-2.0",
+  "profiles": ["backend", "db", "development", "production", "full"],
+  "mcp": {
+    "type": "http",
+    "url": "https://mcp.supabase.com/mcp"
+  },
+  "skills": ["supabase-postgres-best-practices", "nextjs-supabase-auth"],
+  "transport": "https://mcp.supabase.com/mcp (Streamable HTTP)",
+  "auth": "OAuth 2 via compatible MCP harness; never store Supabase service-role keys in repository files.",
+  "enforcement": "Read-only SQL and log inspection by default; applying migrations, mutating production data, or deploying Edge Functions requires explicit user authorization per AGENTS.md §21-22."
+}
